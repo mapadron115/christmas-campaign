@@ -1,6 +1,7 @@
 'use strict';
 const $ = x => document.getElementById(x);
 const shapes = {
+  qr:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v3m-7 4h3m4 0h-.2M6 6h1v1H6zM6 17h1v1H6zM17 6h1v1h-1z',
   key:'M14 14a6 6 0 1 0-4-4L2 18v4h4v-3h3v-3h3z M17 6l1 1',
   mail:'M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM2 6l10 7L22 6',
   arrow:'M3 12h17m-6-6 6 6-6 6',out:'M6 18 19 5H7m12 0v12',
@@ -50,7 +51,7 @@ function copyBtn(f){return `<button class="tiny" data-copy="${f.url}" title="Cop
 function detail(item,share){
  const {code,name,files,hint}=item;
  return `<details data-index="${code}"><summary><span class="no">${code}</span><span class="name">${name}</span><span class="qty">${files.length===1?'1 sheet':files.length+' cards'}</span>${icon('down')}</summary>
- <div class="items"><p class="soft">${hint}</p>${files.map(f=>`<div class="send" data-num="${f.number}"><a ${external} href="${f.url}">${icon('mail')} ${f.title} ${icon('out')}</a>${copyBtn(f)}</div>`).join('')}</div></details>`;
+ <div class="items"><p class="soft">${hint}</p>${files.map(f=>`<div class="send" data-num="${f.number}"><a ${external} href="${f.url}">${icon('mail')} ${f.title} ${icon('out')}</a><div class="copytools">${share?'<button class="tool" data-qr="'+f.url+'" data-title="'+f.number+'" aria-label="Show QR for '+f.number+'">'+icon('qr')+' QR</button>':''}${copyBtn(f)}</div></div>`).join('')}</div></details>`;
 }
 $('quick').innerHTML=letters.slice(0,2).map(l=>`<article><div class="letterIcon">${icon(l.label)}</div><div><div class="no">${l.code} &nbsp; / &nbsp; ${l.code==='P02'?'Personal':'Shared'}</div><h3><a href="${l.files[0].url}" ${external}>${l.name}</a></h3></div>${copyBtn(l.files[0])}</article>`).join('');
 function mailList(share){
@@ -71,12 +72,22 @@ function mailList(share){
  input.oninput=run;run();
 }
 mailList(false);
+const playerUrl=target=>new URL(target,'https://mapadron115.github.io/christmas-campaign/').href;
+function showQR(el){
+ const k=el.dataset.qr,link=window.tableLinks?.[k];if(!link){toast('This card is unavailable. Use Copy link.');return}
+ const [size,pattern]=link;
+ $('scanTitle').textContent=el.dataset.title==='Table'?'Player entrance':'Handout '+el.dataset.title;
+ $('scanHelp').textContent=k==='#handouts'?'Scan to open the player handouts.':'Scan to open this handout on your own device.';
+ $('matrix').innerHTML='<svg role="img" aria-label="QR code for '+el.dataset.title+'" viewBox="0 0 '+size+' '+size+'" shape-rendering="crispEdges"><rect width="'+size+'" height="'+size+'" fill="white"/><path fill="#0a2523" d="'+pattern+'"/></svg>';
+ $('scanCopy').dataset.copy=k;$('scanCopy').title='Copy link to '+el.dataset.title;$('scan').showModal();
+}
 let lastToast;
 function toast(msg){clearTimeout(lastToast);$('toast').textContent=msg;lastToast=setTimeout(()=>$('toast').textContent='',2200)}
 document.addEventListener('click',async e=>{
+ const qr=e.target.closest('[data-qr]');if(qr){showQR(qr);return}
  const el=e.target.closest('button[data-copy]');if(!el)return;
- const url=new URL(el.dataset.copy,location.href).href;
- try{await navigator.clipboard.writeText(url);toast('Link copied · '+el.title.slice(13))}
+ const url=playerUrl(el.dataset.copy);
+ try{await navigator.clipboard.writeText(url);if(el===$('scanCopy')){el.textContent='Copied';setTimeout(()=>el.textContent='Copy link',1800)}else toast('Link copied · '+el.title.slice(13))}
  catch{$('copyText').value=url;$('copyBox').showModal();$('copyText').select()}
 });
 function link(href,text,more='',cl='tool',sym='out'){return `<a class="${cl}" href="${encodeURI(href)}" ${more||external}>${text} ${icon(sym)}</a>`}
@@ -125,7 +136,7 @@ function initializeMaps(){
  });
 }
 function sharing(){
- return title('Single deliveries','Send a handout','Copy one link at a time. Each link opens just that card or sheet. Interactive boards keep their own state on each device.')+
+ return title('Single deliveries','Send a handout','Copy one link at a time. Each QR code opens just that card or sheet. Interactive boards keep their own state on each device.','<button class="button" data-qr="#handouts" data-title="Table">'+icon('qr')+' Player entrance QR</button>')+
  '<div class="sub"><h3>31 handouts</h3><label class="search">'+icon('search')+'<input type="search" id="gmsearch" placeholder="Find P03-2, pond, mail…" aria-label="Find a handout"></label></div><div id="sharing"></div><p id="gmempty" hidden>No matching handouts.</p>';
 }
 const pages={gm:books,cast:characters,atlas:maps,share:sharing};

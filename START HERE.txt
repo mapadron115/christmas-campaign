@@ -11,8 +11,9 @@ THE CAMPAIGN WEBSITE
 
 Open index.html for the player entrance and the GM desk. The spoiler
 warning helps with accidental reveals. Files on GitHub are public.
-Send online handouts with Copy link on the live site. File links copied
-from a local folder only work on that computer.
+On the GM desk choose Handouts. Copy link and QR both open the hosted
+version on a player's device, even from this offline edition. For a fully
+offline game, use the handout files on this computer or share the files.
 
 Open soundboard.html on your GM display. Keys 1 through 4 play the crash,
 radio click, clash and train horn. Esc stops all sounds. The soundboard

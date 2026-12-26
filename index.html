@@ -8,11 +8,12 @@
 <title>The Forty-Eighth Hour · A very cursed Christmas</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-latin-wght-normal.woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=18">
+<link rel="stylesheet" href="assets/site.css?v=19">
 <script defer src="assets/mail.js"></script>
 <script defer src="assets/atlas.js"></script>
 <script defer src="assets/cast.js?v=18"></script>
-<script defer src="assets/main.js?v=18"></script>
+<script defer src="assets/codes.js"></script>
+<script defer src="assets/main.js?v=19"></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -84,6 +85,11 @@
  <div class="label">GM access &nbsp; / &nbsp; Spoilers</div><h2 id="gate-title">Behind the screen</h2>
  <p>The game master’s desk reveals the puzzles, hidden rooms, characters and ending. Keep it off the player display.</p>
  <form method="dialog" class="row"><button class="button pale" value="back" autofocus>Go back</button><button class="button red" value="enter">Open GM desk <i data-icon="arrow"></i></button></form>
+</dialog>
+<dialog id="scan" aria-labelledby="scanTitle">
+ <div class="label">The Forty-Eighth Hour</div><h2 id="scanTitle">Player entrance</h2>
+ <div id="matrix"></div><p id="scanHelp"></p>
+ <form method="dialog" class="row"><button id="scanCopy" class="button pale" type="button">Copy link</button><button class="button red" value="done" autofocus>Done</button></form>
 </dialog>
 <dialog id="copyBox" aria-label="Handout link"><h3>Share this handout</h3><input id="copyText" readonly aria-label="Link to handout"><form method="dialog"><button class="button red">Done</button></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>

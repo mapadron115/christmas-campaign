@@ -277,4 +277,13 @@ body:has(dialog[open]){overflow:hidden}
  .send .copyLabel{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.tabs .sounds{display:flex;gap:6px;align-items:center;color:#ffdaa2}.tabs .sounds .i{width:15px}@media(max-width:600px){.tabs{gap:10px;flex-wrap:wrap;justify-content:flex-start}.tabs a{font-size:13px;padding-block:8px}.tabs .sounds{gap:3px}.tabs .sounds .i{display:none}.tabs{padding-bottom:9px}}@media(max-width:435px){.tabs{column-gap:16px;row-gap:1px}.tabs .sounds{display:none}}@media print{header,.top,.gmHead,footer,.row,.tool,.lead,.tiny,.textlink,.search,.filter,#gate{display:none!important}.paper{padding:0}.wrap{width:100%}.maps{grid-template-columns:1fr 1fr}.map,.book,.sheet{break-inside:avoid}}
+.tabs .sounds{display:flex;gap:6px;align-items:center;color:#ffdaa2}.tabs .sounds .i{width:15px}@media(max-width:600px){.tabs{gap:10px;flex-wrap:wrap;justify-content:flex-start}.tabs a{font-size:13px;padding-block:8px}.tabs .sounds{gap:3px}.tabs .sounds .i{display:none}.tabs{padding-bottom:9px}}@media(max-width:435px){.tabs{column-gap:16px;row-gap:1px}.tabs .sounds{display:none}}.copytools{display:flex;align-items:center;gap:6px;flex:none}
+#scan{max-width:min(94vw,474px);text-align:center}
+#scan::backdrop{background:#0b2c2b;backdrop-filter:none}
+#scan h2{margin-bottom:12px}
+#scan .row{justify-content:center;margin-top:18px}
+#matrix svg{display:block;margin:0 auto 12px;width:min(100%,49dvh,366px);height:auto}
+#scanHelp{font-size:14px}
+@media(max-width:510px){#sharing .send .copyLabel{display:none}#sharing .send .tool{padding-inline:9px}#sharing .items{margin-left:0}}
+@media(max-height:530px) and (min-width:520px){#scan{max-width:90vw;width:620px;padding:20px}#matrix{float:left;width:52%}#matrix svg{width:min(100%,71dvh)}#scan .label{display:none}#scan .row{flex-wrap:nowrap;gap:7px}#scan h2{font-size:30px}}
+@media print{header,.top,.gmHead,footer,.row,.tool,.lead,.tiny,.textlink,.search,.filter,#gate{display:none!important}.paper{padding:0}.wrap{width:100%}.maps{grid-template-columns:1fr 1fr}.map,.book,.sheet{break-inside:avoid}}

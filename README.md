@@ -2,7 +2,7 @@
 
 [A very cursed Christmas](https://mapadron115.github.io/christmas-campaign/) for six level 18 sorcerers. The site is static and the player entrance works without an account.
 
-* [Player handouts](https://mapadron115.github.io/christmas-campaign/#handouts) — share a single letter, puzzle or board with its Copy link button.
+* [Player handouts](https://mapadron115.github.io/christmas-campaign/#handouts) — share a single letter, puzzle or board with its Copy link button. The GM handout list also has a QR code per file and a separate player entrance code.
 * [GM desk](https://mapadron115.github.io/christmas-campaign/#gm) — adventure reader, ledger, characters, maps and print books.
 * [Character sheets](https://mapadron115.github.io/christmas-campaign/#cast) — 18 level 18 builds, campaign notes, six favorites each and a [printable cast book](pdf/Cast-at-the-table.pdf). The original level 20 boss profiles are on GM 20.
 * [Soundboard](https://mapadron115.github.io/christmas-campaign/soundboard.html) — play individual cues with 1–4, Q–R or A–F. Escape stops all sounds.

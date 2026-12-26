@@ -193,6 +193,15 @@
       }
     }
   },
-  "trackers": {},
+  "trackers": {
+    "actionStars": [
+      "[\"Malicious Radiance\",\"Light Lance and Light Constructs\"]",
+      "[\"Malicious Radiance\",\"Luminous Architecture\"]",
+      "[\"Malicious Radiance\",\"Murderous Designation\"]",
+      "[\"Malicious Radiance\",\"Radiant Pursuit\"]",
+      "[\"Feat\",\"Simple Domain\"]",
+      "[\"Malicious Radiance\",\"Maximum • Malicious Aurora\"]"
+    ]
+  },
   "format": "ritual-archive-character-1"
 }

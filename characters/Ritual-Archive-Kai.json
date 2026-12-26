@@ -1,0 +1,193 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18kai",
+    "name": "Kai",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Warrior",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 17,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 15,
+      "WIS": 18,
+      "CHA": 10
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "STR"
+    },
+    "abilities": {
+      "STR": 18,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 15,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "The Pulse Remembers",
+      "8": "The Thumb's Diagnosis",
+      "12": "Borrowed Hours",
+      "16": "Oathbound Ally"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Warrior",
+      "2": "Warrior",
+      "3": "Warrior",
+      "4": "Warrior",
+      "5": "Warrior",
+      "6": "Warrior",
+      "7": "Warrior",
+      "8": "Warrior",
+      "9": "Warrior",
+      "10": "Warrior",
+      "11": "Warrior",
+      "12": "Warrior",
+      "13": "Warrior",
+      "14": "Warrior",
+      "15": "Warrior",
+      "16": "Warrior",
+      "17": "Warrior",
+      "18": "Warrior"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e510",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Imbuement",
+    "backgroundTool": "Thieves’ Tools",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "vengeful",
+    "feats": [],
+    "tools": [
+      "Thieves’ Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   OPPOSITION   /   LEVEL 18\n\nProposed Designated organization for the GM to approve is the North Pole sleigh guard. Record its actual membership. A visitor or any player character is not automatically a member. Using Chain Jail even once on a nonmember kills Kai with no save, even on a miss.\n\nFIRST TURN   /   Conjure chains as a bonus action. Against an unconfirmed target use Index • Steal Chain as an action for 2 CE within 30 ft. Make a melee CE attack. On a hit, suppress spending and recovery through the end of your next turn. Do not bank a technique unless Emperor Time permits it.\n\nNEXT DECISION   /   Against a confirmed member, Chain Jail costs an action and 2 CE. Twin Fetters can check the same attack against a second confirmed member within 30 ft of the first for 2 more CE after a hit. Independently track both restraints. Dowsing cannot turn a mistaken claim into certainty.\n\nKEEP TRACK   /   Emperor Time starts for a bonus action and 2 CE. Mark one lifespan hour immediately and another at each later turn start while active. Every cumulative 24 hours permanently costs 5 max HP. Carry the remainder forward. Borrowed Hours also spends six hours.\n\nPRINTED SCENE   /   For the count 10 role, use AC 21, HP 145 and +10 saves. Lash two foes within 60 ft, Str DC 20 or 4d10 force and pull 20 ft toward the sleigh. Success halves and cancels the pull. This is the printed lash, not Chain Jail. Showing the jade charm or breaking the amulet, AC 18 and 45 HP, frees the drivers and Kai leaves.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Warrior": [
+        "Athletics",
+        "Intimidation"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Jade amulet",
+      "Pair of hook blades on chains",
+      "Broken harness buckle",
+      "List of the captured drivers"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18kai_0",
+        "name": "Lifespan hours toward next 24",
+        "max": 24,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18kai_1",
+        "name": "Twin Fetters held",
+        "max": 2,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18kai_2",
+        "name": "Jade amulet damage",
+        "max": 45,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Emperor’s Chains\",\"The Designated\"]",
+      "[\"Emperor’s Chains\",\"Middle • Chain Jail\"]",
+      "[\"Emperor’s Chains\",\"Index • Steal Chain\"]",
+      "[\"Emperor’s Chains\",\"Emperor Time\"]",
+      "[\"Emperor’s Chains\",\"Twin Fetters\"]",
+      "[\"Emperor’s Chains\",\"Thumb and ring\"]"
+    ]
+  }
+}

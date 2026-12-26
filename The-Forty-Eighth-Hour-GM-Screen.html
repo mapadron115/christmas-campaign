@@ -132,8 +132,8 @@ button.primary:hover:not(:disabled){background:#19625e}
 #nav button.sel{background:#15524f;color:white}
 #nav button.sel b{color:#f3d295}
 #view{overflow:auto;scrollbar-width:thin;padding:0 19px 28px}
-.tools{display:flex;background:#e1e9e6;gap:5px;align-items:center;position:sticky;top:0;z-index:2;margin:0 auto;padding:11px 0;max-width:816px}
-#openCrew{font:670 12px/1.4 var(--sans);padding:6px 10px;text-decoration:none;border-radius:5px;background:#145853;color:white}#openCrew[hidden]{display:none}
+.tools{display:flex;flex-wrap:wrap;background:#e1e9e6;gap:5px;align-items:center;position:sticky;top:0;z-index:2;margin:0 auto;padding:11px 0;max-width:816px}
+#openCrew,#soundCues{font:670 12px/1.4 var(--sans);padding:6px 10px;text-decoration:none;border-radius:5px;background:#145853;color:white}#soundCues[hidden],#openCrew[hidden]{display:none}
 .tools button{padding:6px 10px;font-weight:620;font-size:12px}
 .tools span{font-weight:690;font-size:13px;color:#304a4c;margin:0 auto 0 5px}
 #pagebox{margin:0 auto;max-width:816px}
@@ -502,7 +502,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <nav class="sidenav screen" id="toc" aria-label="Table of contents">
 <div class="navhead"><div id="navTabs" class="pick"><button data-mode="g">GM pages</button><button data-mode="p">Handouts</button></div><input type="search" id="find" placeholder="Find text in this book" aria-label="Search this book"></div><div id="nav"></div></nav>
 <div id="view"><div class="screen tools">
-<button id="prev" aria-label="Previous page">←</button><button id="next" aria-label="Next page">→</button><span id="number"></span><button id="openAtlas" type="button" hidden>Projector ↗</button><a id="openCrew" href="characters/Night-Shift-Builder.html" target="night-shift" rel="noreferrer" hidden>Open defenders ↗</a><button id="solo">Open handout</button><button id="savehand">Save copy</button><button id="print">Print page</button>
+<button id="prev" aria-label="Previous page">←</button><button id="next" aria-label="Next page">→</button><span id="number"></span><button id="openAtlas" type="button" hidden>Projector ↗</button><a id="soundCues" href="soundboard.html" target="winter-sound" hidden>Soundboard ↗</a><a id="openCrew" href="characters/Night-Shift-Builder.html?edition=18" target="night-shift" rel="noreferrer" hidden>Cast ↗</a><button id="solo">Open handout</button><button id="savehand">Save copy</button><button id="print">Print page</button>
 </div><div id="pieceBar" class="screen" hidden><label for="pieceSelect">Share</label><select id="pieceSelect"></select><small id="pieceNote"></small></div><div id="pagebox"></div><div id="actions" class="screen"></div></div>
 <aside id="track" class="screen" aria-label="Local game ledger"></aside>
 </div>
@@ -829,7 +829,7 @@ function jump(id,fromHash=false){
  if(!kit)for(let sp of $('pagebox').querySelectorAll('[data-label=kit]')){const a=document.createElement('a');a.dataset.goto=sp.textContent.toLowerCase();a.href='#'+a.dataset.goto;a.textContent=sp.textContent;sp.replaceWith(a)}
  $('pagebox').querySelectorAll('figure').forEach(el=>{el.onclick=()=>el.classList.toggle('wider')});
  $('number').textContent=(kit?'Handout ':'GM  ')+n+' / '+book[mode].length;
- $('openAtlas').hidden=kit||!atlasPresent;$('openCrew').hidden=kit||![16,17,26].includes(n);$('prev').disabled=n===1;$('next').disabled=n===book[mode].length;
+ $('openAtlas').hidden=kit||!atlasPresent;$('openCrew').hidden=kit||![16,17,20,21,22,26].includes(n);$('soundCues').hidden=kit;$('prev').disabled=n===1;$('next').disabled=n===book[mode].length;
  $('solo').hidden=$('savehand').hidden=!kit; preparePieces(kit);
  const map={3:[3,2],4:[1,4],5:[1],6:[2],7:[13],8:[5],9:[5],10:[6],11:[6],12:[7,8],13:[7,8],14:[9,10],15:[9,10],16:[11],17:[11],18:[12],19:[12],20:[12],21:[12],22:[12],23:[13],26:[11]};
  const related=kit?[Object.keys(map).find(g=>map[g].includes(n))||1]:(map[n]||[]);

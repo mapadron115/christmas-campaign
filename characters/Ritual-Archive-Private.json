@@ -1,0 +1,198 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18private",
+    "name": "Private",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Support Specialist",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 16,
+      "CON": 17,
+      "INT": 12,
+      "WIS": 15,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "CON"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 16,
+      "CON": 18,
+      "INT": 12,
+      "WIS": 15,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "14": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "14": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Beginner’s Luck",
+      "8": "Blessing of Fortune",
+      "12": "Healer",
+      "14": "Innate Luck",
+      "16": "Inspiring Leader"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Support Specialist",
+      "2": "Support Specialist",
+      "3": "Support Specialist",
+      "4": "Support Specialist",
+      "5": "Support Specialist",
+      "6": "Support Specialist",
+      "7": "Support Specialist",
+      "8": "Support Specialist",
+      "9": "Support Specialist",
+      "10": "Support Specialist",
+      "11": "Support Specialist",
+      "12": "Support Specialist",
+      "13": "Support Specialist",
+      "14": "Support Specialist",
+      "15": "Support Specialist",
+      "16": "Support Specialist",
+      "17": "Support Specialist",
+      "18": "Support Specialist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e274",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "window",
+    "backgroundFeat": "Simple Domain",
+    "backgroundTool": "Calligrapher’s Tools",
+    "backgroundEquipment": [
+      "Set of fine clothes for work",
+      "A pair of cursed glasses that let you see curses",
+      "Calligrapher’s tools",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "earnest",
+    "feats": [],
+    "tools": [
+      "Calligrapher’s Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE PENGUINS   /   LEVEL 18\n\nAsk who was left behind. Know their name. Go back for them when the others turn toward the exit.\n\nFIRST TURN   /   Help an ally make the critical check or Dodge while you hold a narrow route. At level 18, each qualifying good-luck observation earns three Miracles, capped at six. Spend only what you have actually witnessed.\n\nNEXT DECISION   /   When you fail a roll, Miraculous Outcome uses your reaction, 1 CE and one Miracle to add 1d10. Blind Luck also has a reaction version. With your reaction already spent, the normal once-per-round reduction is still an option if you have a Miracle.\n\nKEEP TRACK   /   Keep two Miracles and 2 CE for Deadly Miracle. Mastered Reverse Technique allows two free-action heals on your own turn at 35 HP per CE. Respect touch, valid targets and the remaining reserve. Reset the two-use marker each turn.\n\nPRINTED SCENE   /   At count 10 the four Penguins share one radio assist. Spend it to remove every toy squad, unless the crew already held a rescue deadline for four hours. One call covers all four Penguins.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Support Specialist": [
+        "Medicine",
+        "Insight"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Medical satchel",
+      "Warm blanket",
+      "Spare whistle",
+      "Paper star signed by the crew"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18private_0",
+        "name": "Miracles held",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18private_1",
+        "name": "Free heals this turn",
+        "max": 2,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18private_2",
+        "name": "Team radio assist spent",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Miracle\",\"Little Miracles & Blind Luck\"]",
+      "[\"Miracle\",\"Miraculous Outcome\"]",
+      "[\"Feat (Lv 8)\",\"Blessing of Fortune\"]",
+      "[\"Miracle\",\"Deadly Miracle\"]",
+      "[\"Support Specialist\",\"Mastered Reverse Technique\"]",
+      "[\"Feat (Lv 4)\",\"Beginner’s Luck\"]"
+    ]
+  }
+}

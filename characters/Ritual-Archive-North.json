@@ -1,0 +1,197 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18north",
+    "name": "North",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Warrior",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 17,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 10,
+      "WIS": 15,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "STR"
+    },
+    "abilities": {
+      "STR": 18,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 10,
+      "WIS": 15,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Literal Minds",
+      "8": "Scrap Armor",
+      "12": "Assembly Line",
+      "16": "Demolition Order"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Warrior",
+      "2": "Warrior",
+      "3": "Warrior",
+      "4": "Warrior",
+      "5": "Warrior",
+      "6": "Warrior",
+      "7": "Warrior",
+      "8": "Warrior",
+      "9": "Warrior",
+      "10": "Warrior",
+      "11": "Warrior",
+      "12": "Warrior",
+      "13": "Warrior",
+      "14": "Warrior",
+      "15": "Warrior",
+      "16": "Warrior",
+      "17": "Warrior",
+      "18": "Warrior"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e524",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "hard-worker",
+    "backgroundFeat": "Dual Wielder",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "Set of body weights that weigh 50+ pounds (for each part of your body)",
+      "3 books containing training strategies",
+      "Training gi",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "honor",
+    "feats": [],
+    "tools": [],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE GUARDIANS   /   LEVEL 18\n\nEvery gift has a name. When a player explains what they mean to do tomorrow, stop carving long enough to listen. This sheet is for a level 18 ally or alternate fight.\n\nFIRST TURN   /   Use First Assembly as an action for 3 CE in a free space within 5 ft. Give a bonus-action group instruction within 60 ft, such as “carry the loose parcels off the belt.” The original can act on its creation turn. Give it one reachable, unattended unit of material if it should replicate.\n\nNEXT DECISION   /   When you have four ordinary replicas within 30 ft and within 10 ft of an open Large footprint, spend 2 CE and an action to merge them into the Foreman. Its current HP comes from the surviving parts, up to 40. If you need bodies at two doors, keep them separate.\n\nKEEP TRACK   /   At level 18 the body limit is twelve. A new replica normally waits until the next round. Assembly Line moves the single replication step to a bonus action and lets new workers act this round. It competes with changing the order. Do not replicate twice.\n\nPRINTED SCENE   /   Use GM 20 for the original level 20 boss, AC 23, HP 810, CE 180 and two resistance bells. Mark Nice or Naughty, use the printed toy squads, and keep the press moving even if North falls. Read the four replies after all three systems are stopped. This build does not gain extra boss actions.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Warrior": [
+        "Perception",
+        "Intimidation"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Two curved sabers",
+      "Bag of carved wooden parts",
+      "One unfinished toy",
+      "Workshop ledger",
+      "Red pencil and six name tags"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18north_0",
+        "name": "Builder bodies on the floor",
+        "max": 12,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18north_1",
+        "name": "Self-Sustaining used",
+        "max": 1,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18north_2",
+        "name": "Foreman damage",
+        "max": 40,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18north_3",
+        "name": "Distinct replies",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"The Builder\",\"First Assembly\"]",
+      "[\"The Builder\",\"The Foreman\"]",
+      "[\"The Builder\",\"One instruction\"]",
+      "[\"Feat (Lv 12)\",\"Assembly Line\"]",
+      "[\"The Builder\",\"Replication\"]",
+      "[\"The Builder\",\"Master Craftsmen\"]"
+    ]
+  }
+}

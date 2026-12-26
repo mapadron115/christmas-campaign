@@ -22,8 +22,9 @@ const shapes = {
 function icon(n){return `<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="${shapes[n]}"/></svg>`}
 document.querySelectorAll('[data-icon]').forEach(x=>x.outerHTML=icon(x.dataset.icon));
 const external='target="_blank" rel="noopener"';
-const gm='The-Forty-Eighth-Hour-GM-Screen.html';
-const night='characters/Night-Shift-Builder.html';
+const gm='The-Forty-Eighth-Hour-GM-Screen.html?edition=18';
+const castBook='pdf/Cast-at-the-table.pdf';
+const night='characters/Night-Shift-Builder.html?edition=18';
 const pdf='pdf/The-Forty-Eighth-Hour-';
 const archive='https://github.com/mapadron115/christmas-campaign/releases/latest/download/The-Forty-Eighth-Hour.zip';
 const hints=[
@@ -89,18 +90,18 @@ function books(){
  book('book','The adventure <span>26 pages</span>','Read the promise on page 2. Keep pages 24–26 open for the finale.',link(gm+'#g2','Read in browser','','lead')+link(gmbook,'PDF')+fileLink(gmbook))+
  book('mail','Player kit <span>13 pages</span>','Print six copies of P02. This file includes later clues. Share single cards during play.',link('#share','Send a card','data-nav','lead','arrow')+link(players,'PDF')+fileLink(players))+
  book('map','GM map guide <span>2 pages</span>','Scene keys on the front, room connections on the back. Print double-sided.',link('#atlas','Map atlas','data-nav','lead','arrow')+link(mapbook,'PDF')+fileLink(mapbook))+
- book('group','Character sheets','Open the campaign builder for the cast and live trackers. Choose a JSON file for import into the main Archive.',link('#cast','View cast','data-nav','lead','arrow')+link(night,'Builder'))+
+ book('group','Character sheets <span>18 builds</span>','Open the cast for live trackers, individual JSON files and one printable page per character.',link('#cast','View cast','data-nav','lead','arrow')+link(castBook,'Print book'))+
  book('sound','Soundboard','Play individual cues from a separate tab while the map stays on the projector.',link('soundboard.html','Open board','','lead'))+
  book('doc','Table setup','Printing, setup, handout timing and rules for the night shift.',link('START HERE.txt','Read notes')+link(gm+'#g24','Ledger'))+
  '</div><div class="note"><strong>Projecting with minis</strong> &nbsp; Use Win + P and choose Extend. In the projector, open GM controls and move the player window to the second display. Press C and match the ruler to five bases. Press Enter to send a scene. The GM ledger and player boards are separate, and each browser keeps its own changes.</div>';
 }
 function characters(){
  const groups=[...new Set(window.cast.map(s=>s.group))];
- return title('Behind the screen','Character sheets','The level 18 sheets are playable alternatives. The printed boss rules and support turns still run the one-shot as written.',link(night,'Campaign builder','','button'))+
- '<div class="books">'+book('book','North &amp; Pitch <span>Level 20</span>','Original boss rules for the workshop. Use the GM ledger for current HP, CE and the bell count.',link(gm+'#g20','Boss sheets')+link(gm+'#g21','Domain')+link(gm+'#g25','Quick reference'))+'</div>'+
+ return title('Behind the screen','Character sheets','All 18 builds use Ritual Archive rules. Pick a full sheet or the printed encounter role for each character. The four Penguins share one radio assist.',link(night,'Campaign builder','','button'))+
+ '<div class="books">'+book('group','Cast at the table <span>18 pages</span>','Each page has stats, an opening turn, resource costs and the encounter rules. Quick page jumps straight to a character.',link(castBook,'Open PDF')+fileLink(castBook))+book('book','North &amp; Pitch <span>Level 20</span>','Original boss rules for the workshop. Use the GM ledger for current HP, CE and the bell count.',link(gm+'#g20','Boss sheets')+link(gm+'#g21','Domain')+link(gm+'#g25','Quick reference'))+'</div>'+
  '<div class="sub"><h3>Level 18 roster</h3><label class="search"><i></i>'+icon('search')+'<input id="crewFilter" aria-label="Search characters" type="search" placeholder="Search name, class, technique"></label></div>'+
- groups.map(group=>`<section class="roster-group"><div class="rubric">${group}</div><div class="roster">${window.cast.filter(x=>x.group===group).map(x=>`<article class="sheet"><div class="detail"><h3>${x.name}<span>${x.cls}</span></h3><p class="soft"><strong>${x.power}.</strong> ${x.role}</p></div><div class="book-actions">${link(night+'?sheet='+x.id,'Open sheet','','lead')}${fileLink(x.link,'JSON')}</div></article>`).join('')}</div></section>`).join('')+
- '<p class="note" id="nobody" hidden>No characters match that search.</p><p class="note">Edits stay in this browser. Export a backup before changing devices. To add a sheet to your <a href="https://mapadron115.github.io/JJK-D-D-Library/builder.html" target="_blank" rel="noopener">Ritual Archive builder</a>, download its JSON and choose <strong>Import backup</strong>.</p>';
+ groups.map(group=>`<section class="roster-group"><div class="rubric">${group}</div><div class="roster">${window.cast.filter(x=>x.group===group).map(x=>`<article class="sheet"><div class="detail"><h3>${x.name}<span>${x.cls}</span></h3><p class="soft"><strong>${x.power}.</strong> ${x.role}</p></div><div class="book-actions">${link(night+'&sheet='+x.id,'Open sheet','','lead')}${link(castBook+'#page='+(window.cast.indexOf(x)+1),'Quick page','','tool','doc')}${fileLink(x.link,'JSON')}</div></article>`).join('')}</div></section>`).join('')+
+ '<p class="note" id="nobody" hidden>No characters match that search.</p><p class="note">The guest cast uses the human sorcerer option for builder stats. Their appearance stays as written. Edits stay in this browser. Export a backup before changing devices. To add a sheet to your <a href="https://mapadron115.github.io/JJK-D-D-Library/builder.html" target="_blank" rel="noopener">Ritual Archive builder</a>, download its JSON and choose <strong>Import backup</strong>.</p>';
 }
 function mapCard(s){
  return `<article class="map" data-map="${s.i}"><a class="preview" ${external} aria-label="Full view of ${s.title}"><img alt="${s.title}" loading="lazy"></a><h3><span class="no">${s.i}</span>${s.title}</h3><p>GM ${s.pg} · ${s.size|| (s.i==='10A'?'20 x 11':'Reference')}</p>${s.views.length>1?`<select aria-label="${s.title} view">${s.views.map((v,i)=>`<option value="${i}">${v[0]}</option>`).join('')}</select>`:''}<div class="actions"></div><details><summary>Setup ${icon('down')}</summary><p class="tip">${s.tip}</p></details></article>`;
@@ -137,6 +138,7 @@ function go(){
   return;
  }
  if($('gate').open)$('gate').close('ignore');
+ if(!isGM&&Object.hasOwn(pages,cur)){allowed=false;try{sessionStorage.removeItem('forty8-gm')}catch{}}
  $('player').hidden=isGM;$('master').hidden=!isGM;
  document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const prevGM=Object.hasOwn(pages,cur);cur=key;

@@ -1,0 +1,190 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18bunny",
+    "name": "Bunny",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Warrior",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 17,
+      "DEX": 16,
+      "CON": 15,
+      "INT": 12,
+      "WIS": 18,
+      "CHA": 10
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "STR"
+    },
+    "abilities": {
+      "STR": 18,
+      "DEX": 16,
+      "CON": 15,
+      "INT": 12,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Doormat",
+      "8": "Mail Slot",
+      "12": "Spare Key",
+      "16": "The Vault"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Warrior",
+      "2": "Warrior",
+      "3": "Warrior",
+      "4": "Warrior",
+      "5": "Warrior",
+      "6": "Warrior",
+      "7": "Warrior",
+      "8": "Warrior",
+      "9": "Warrior",
+      "10": "Warrior",
+      "11": "Warrior",
+      "12": "Warrior",
+      "13": "Warrior",
+      "14": "Warrior",
+      "15": "Warrior",
+      "16": "Warrior",
+      "17": "Warrior",
+      "18": "Warrior"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e513",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "hard-worker",
+    "backgroundFeat": "Mobile",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "Set of body weights that weigh 50+ pounds (for each part of your body)",
+      "3 books containing training strategies",
+      "Training gi",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "reliable",
+    "feats": [],
+    "tools": [],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE GUARDIANS   /   LEVEL 18\n\nCount Button twice if you have to. The name Bunny leaves off the roll is his own. Give someone else the punch when they ask him to get aboard.\n\nFIRST TURN   /   The Warren is your furnished hall. At the safe destination, spend an action and 2 CE touching a surface to hang the first 5-ft door. Specify the painters and escorts who may pass. The first door alone cannot carry people across the gap.\n\nNEXT DECISION   /   Reach the other bank and hang a second door for another action and 2 CE. Travelers need permission at both ends. Ordinary doors connect within 300 ft of their entry. Keyholder’s Step uses a bonus action and 1 CE for a special passage to a perceived door within 500 ft, with willing hand-holders.\n\nKEEP TRACK   /   At level 18 you may keep eight exterior doors. Record every door’s location and permissions. Closing one does not reset a traveler’s origin. If the train is already safe, cover the door while someone calls the roll.\n\nPRINTED SCENE   /   At count 10, move up to three willing allies, including unconscious friends, through a tunnel. Each lands within 60 ft of its starting point and within 10 ft of the others. If fallen, set two eggs within 60 ft for the next 10. Bursts reach 10 ft, 4d8 thunder, Dex DC 19 halves, one burst per target. Kick an egg 20 ft with an interaction. Offer him the last seat. If fallen, use AC 20, 125 HP and +10 saves. A PC who remembers this Guardian can spend a reaction for advantage on a save against them. An adjacent action offering the missing choice or an action within 30 ft spending three pooled matching Spirit points restores a living friend. They can help from the next friendly window.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Warrior": [
+        "Perception",
+        "Survival"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Pair of curved throwing sticks",
+      "Pouch of eggs",
+      "Carriage punch",
+      "Jade charm on a cord"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18bunny_0",
+        "name": "Open exterior doors",
+        "max": 8,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18bunny_1",
+        "name": "Passengers safe",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18bunny_2",
+        "name": "Hope assist used",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Hide and Seek\",\"The Mansion Door\"]",
+      "[\"Hide and Seek\",\"Scream\"]",
+      "[\"Hide and Seek\",\"Keyholder’s Step\"]",
+      "[\"Hide and Seek\",\"Release and stranding\"]",
+      "[\"Hide and Seek\",\"Paired Doors and More Rooms\"]",
+      "[\"Hide and Seek\",\"The expanded network\"]"
+    ]
+  }
+}

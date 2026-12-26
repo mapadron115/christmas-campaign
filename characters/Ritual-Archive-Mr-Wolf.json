@@ -1,0 +1,201 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18mrwolf",
+    "name": "Mr. Wolf",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Scout",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 15,
+      "DEX": 17,
+      "CON": 16,
+      "INT": 10,
+      "WIS": 12,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "DEX"
+    },
+    "abilities": {
+      "STR": 15,
+      "DEX": 18,
+      "CON": 16,
+      "INT": 10,
+      "WIS": 12,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "The Lock Remembers",
+      "8": "Spare Key",
+      "12": "Sealed Room",
+      "16": "Deadlock"
+    },
+    "classChoices": {
+      "Scout": {
+        "evasion": {
+          "15": [
+            "Wisdom"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Scout",
+      "2": "Scout",
+      "3": "Scout",
+      "4": "Scout",
+      "5": "Scout",
+      "6": "Scout",
+      "7": "Scout",
+      "8": "Scout",
+      "9": "Scout",
+      "10": "Scout",
+      "11": "Scout",
+      "12": "Scout",
+      "13": "Scout",
+      "14": "Scout",
+      "15": "Scout",
+      "16": "Scout",
+      "17": "Scout",
+      "18": "Scout"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e554",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Energy Perception",
+    "backgroundTool": "Thieves’ Tools",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "free",
+    "feats": [],
+    "tools": [
+      "Thieves’ Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   RADIO CONTACTS   /   LEVEL 18\n\n“It was open when I got here.” Show the key to the player who expected a prison break, then ask who actually needs one.\n\nFIRST TURN   /   Touch a lock and read its history with The Lock Remembers, an action and 1 CE. If the party is already under fire, go directly to Pick. Spend your action and 2 CE on a CE ability check against the creator’s CE save DC, or 15 + effect level for environmental magic.\n\nNEXT DECISION   /   On success, open it or suppress it for one minute. Retain the key-copy. Spare Key costs a bonus action and 1 CE to give a copy to an ally. Name both ends of the route before disappearing.\n\nKEEP TRACK   /   Keep 8 CE and a reaction for Deadbolt within 60 ft. Mark it once per short rest. At this level key-copies work out to 120 ft. Record which key opens which lock and who borrowed it.\n\nPRINTED SCENE   /   On the radio, choose one setup job in an unvisited home or save the favor for the workshop. At count 10 free a captive or disable the press or the harness. The cell door was open all along.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Scout": [
+        "Acrobatics",
+        "Insight"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Thieves’ tools and a blank key ring",
+      "Unmarked sedan keys",
+      "Thin steel mirror",
+      "Folded receipt"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18mrwolf_0",
+        "name": "Deadbolt spent",
+        "max": 1,
+        "rest": "short"
+      },
+      {
+        "id": "trk_winter_c48l18mrwolf_1",
+        "name": "Workshop favor spent",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18mrwolf_2",
+        "name": "Suppression rounds elapsed",
+        "max": 10,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Locksmith\",\"Pick\"]",
+      "[\"Locksmith\",\"Turnkey\"]",
+      "[\"Feat (Lv 8)\",\"Spare Key\"]",
+      "[\"Locksmith\",\"Deadbolt\"]",
+      "[\"Locksmith\",\"Rekey\"]",
+      "[\"Feat (Lv 4)\",\"The Lock Remembers\"]"
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18sandy",
+    "name": "Sandy",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Support Specialist",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 15,
+      "WIS": 17,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "WIS"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 15,
+      "WIS": 18,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "14": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "14": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Creative Mind",
+      "8": "Ring Slinging",
+      "12": "Fearless",
+      "14": "Emergency Protocol",
+      "16": "Simple Domain"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Support Specialist",
+      "2": "Support Specialist",
+      "3": "Support Specialist",
+      "4": "Support Specialist",
+      "5": "Support Specialist",
+      "6": "Support Specialist",
+      "7": "Support Specialist",
+      "8": "Support Specialist",
+      "9": "Support Specialist",
+      "10": "Support Specialist",
+      "11": "Support Specialist",
+      "12": "Support Specialist",
+      "13": "Support Specialist",
+      "14": "Support Specialist",
+      "15": "Support Specialist",
+      "16": "Support Specialist",
+      "17": "Support Specialist",
+      "18": "Support Specialist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e126",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "genius",
+    "backgroundFeat": "Healer",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "One letter of recommendation passed down to you from someone of importance",
+      "1 Blank Scroll",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "reserved",
+    "feats": [],
+    "tools": [],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE GUARDIANS   /   LEVEL 18\n\nDraw a boat in the air. Put a sleeping figure in it, then point at the empty place at the helm. Let somebody volunteer. The gold color and sand shapes are cosmetic.\n\nFIRST TURN   /   Use Complex Constructs as an action for 1 CE and 2 Charge to form a ferry within 60 ft. Maintain Focus. It carries up to four Medium riders. Use a bonus action to move up to 30 ft within control range. Give the ferryman a visible place to land.\n\nNEXT DECISION   /   For someone stranded between levels, form a stationary bridge. A transport has no independent attack. Against a hit, use your reaction, 1 CE and 1 Charge to add 3 AC before resolution or reduce damage by 2d10 + 6, choosing one.\n\nKEEP TRACK   /   A full long-rest ring holds 38 Charge. Mark Charge spent separately from Will earned, which caps at six. A basic complex form has 30 Integrity before upgrades. Drop it when Focus or Integrity runs out.\n\nPRINTED SCENE   /   At count 10, carry up to six willing creatures 60 ft and grant each 15 temporary HP, or wake everyone. If fallen, form a 20-ft radius cloud within 60 ft. Wis DC 20 or sleep through the next turn. Damage or an adjacent action wakes a sleeper. A dream door action wakes the sleeper and an ally within 30 ft. Offer to take the watch. If fallen, use AC 20, 125 HP and +10 saves. A PC who remembers this Guardian can spend a reaction for advantage on a save against them. An adjacent action offering the missing choice or an action within 30 ft spending three pooled matching Spirit points restores a living friend. They can help from the next friendly window.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Support Specialist": [
+        "Insight",
+        "Medicine"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Golden ring set around an hourglass",
+      "Three blank dream cards",
+      "Soft sand in a stoppered vial",
+      "Blanket for the relief watch"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18sandy_0",
+        "name": "Ring Charge spent",
+        "max": 38,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18sandy_1",
+        "name": "Will held",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18sandy_2",
+        "name": "Base construct damage",
+        "max": 30,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18sandy_3",
+        "name": "Dreams assist used",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Emerald Will\",\"Emerald Construct\"]",
+      "[\"Emerald Will\",\"The ring\"]",
+      "[\"Emerald Will\",\"Ring Flight and Shield\"]",
+      "[\"Emerald Will\",\"Complex Constructs\"]",
+      "[\"Emerald Will\",\"Hand or vehicle\"]",
+      "[\"Feat (Lv 14)\",\"Emergency Protocol\"]"
+    ]
+  }
+}

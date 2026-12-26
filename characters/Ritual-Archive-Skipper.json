@@ -1,0 +1,190 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18skipper",
+    "name": "Skipper",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Warrior",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 15,
+      "DEX": 16,
+      "CON": 17,
+      "INT": 10,
+      "WIS": 18,
+      "CHA": 12
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "CON"
+    },
+    "abilities": {
+      "STR": 15,
+      "DEX": 16,
+      "CON": 18,
+      "INT": 10,
+      "WIS": 20,
+      "CHA": 12
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "En Passant",
+      "8": "The Gambit",
+      "12": "Sentinel",
+      "16": "Endgame Study"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Warrior",
+      "2": "Warrior",
+      "3": "Warrior",
+      "4": "Warrior",
+      "5": "Warrior",
+      "6": "Warrior",
+      "7": "Warrior",
+      "8": "Warrior",
+      "9": "Warrior",
+      "10": "Warrior",
+      "11": "Warrior",
+      "12": "Warrior",
+      "13": "Warrior",
+      "14": "Warrior",
+      "15": "Warrior",
+      "16": "Warrior",
+      "17": "Warrior",
+      "18": "Warrior"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e559",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "hard-worker",
+    "backgroundFeat": "Tough",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "Set of body weights that weigh 50+ pounds (for each part of your body)",
+      "3 books containing training strategies",
+      "Training gi",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "professional",
+    "feats": [],
+    "tools": [],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE PENGUINS   /   LEVEL 18\n\n“Options, gentlemen.” Give one order at a time. Take the most exposed post yourself and leave Private a way out.\n\nFIRST TURN   /   If the board is empty when initiative starts, place the free pawn. Summon a knight within 30 ft for 2 CE as an action. Use the bonus-action Move to send it in an L up to 15 ft, striking the creature on its landing square for 2d6 + 5 force plus 6 from Endgame Study while only two pieces are in play.\n\nNEXT DECISION   /   When an attack comes for you, spend your reaction and 2 CE on Castling with a piece within 60 ft. The piece takes the attack. If an enemy is forcing a save instead, the swap changes your position. Resolve the effect from there.\n\nKEEP TRACK   /   Six pieces maximum. Each pawn has 46 HP, each knight 64, both AC 19 before Endgame Study. With one or two pieces, use AC 21. One ordinary Move per turn. The Gambit grants a separate Move when a piece is destroyed. Record destroyed pieces by type until the long rest. A queen costs 6 CE.\n\nPRINTED SCENE   /   At count 10 the four Penguins share one radio assist. Spend it to remove every toy squad, unless the crew already held a rescue deadline for four hours. One call covers all four Penguins.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Warrior": [
+        "Insight",
+        "Intimidation"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Tin field chess set",
+      "Short officer’s saber",
+      "Grease pencil and inspection mirror",
+      "Four-channel radio"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18skipper_0",
+        "name": "Pieces currently fielded",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18skipper_1",
+        "name": "Team radio assist spent",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18skipper_2",
+        "name": "Move this turn",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"The Immortal Game\",\"Set the Board\"]",
+      "[\"The Immortal Game\",\"Castling\"]",
+      "[\"The Immortal Game\",\"The Queen\"]",
+      "[\"Feat (Lv 4)\",\"En Passant\"]",
+      "[\"Feat (Lv 8)\",\"The Gambit\"]",
+      "[\"Feat (Lv 16)\",\"Endgame Study\"]"
+    ]
+  }
+}

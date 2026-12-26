@@ -1,0 +1,232 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18pitchblack",
+    "name": "Pitch Black",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Strategist",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 15,
+      "CON": 16,
+      "INT": 17,
+      "WIS": 12,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "INT"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 15,
+      "CON": 16,
+      "INT": 18,
+      "WIS": 12,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "6": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "10": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "6": "feat",
+      "8": "feat",
+      "10": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Faceless Fear",
+      "6": "Night Terror",
+      "8": "Dream Eater",
+      "10": "Mill the Mind",
+      "12": "Skulker",
+      "16": "Simple Domain"
+    },
+    "classChoices": {
+      "Strategist": {
+        "modifications": {
+          "2": [
+            "Heightened Technique",
+            "Subtle Technique"
+          ],
+          "10": [
+            "Distant Technique"
+          ],
+          "17": [
+            "Quickened Technique"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Strategist",
+      "2": "Strategist",
+      "3": "Strategist",
+      "4": "Strategist",
+      "5": "Strategist",
+      "6": "Strategist",
+      "7": "Strategist",
+      "8": "Strategist",
+      "9": "Strategist",
+      "10": "Strategist",
+      "11": "Strategist",
+      "12": "Strategist",
+      "13": "Strategist",
+      "14": "Strategist",
+      "15": "Strategist",
+      "16": "Strategist",
+      "17": "Strategist",
+      "18": "Strategist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e137",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Enhancement",
+    "backgroundTool": "Disguise Kit",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "vengeful",
+    "feats": [],
+    "tools": [
+      "Disguise Kit"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   OPPOSITION   /   LEVEL 18\n\nRepeat a promise in the voice of someone who failed to keep it. Give the players a way to prove the memory false. The target’s player can always invent a fear.\n\nFIRST TURN   /   Waking Terror is an action for 1 CE against one creature within 60 ft. A failed Wisdom save deals 2d8 psychic and gives one Fear Mark. Leave that mark on the target if you want to use Dream Token later. A mark spent for damage is gone.\n\nNEXT DECISION   /   At three marks record a theme, then prepare a Blueprint at rest. If one was prepared earlier, spend your action and 4 CE to call it for a minute. At level 18 it has 144 HP, AC 15 and a 3d8 psychic attack. Use your bonus action to command it. It Dodges in place otherwise.\n\nKEEP TRACK   /   Track a maximum of three Fear Marks per creature separately. Only remaining marks on a target dropping to 0 HP become stored Dream tokens, capped at six. Nightmare Incarnate requires three stored tokens and 10 CE. Never count a level 3 minion as a stored token.\n\nPRINTED SCENE   /   For the printed level 20 adversary use GM 20, AC 22, HP 360, CE 150 and one resistance bell. Use Familiar Voice before the fear save. Bright light denies One with the Dark. Resolve the globe on GM 21. No additional Nightmare Weaver attacks in that fight.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Strategist": [
+        "Arcana",
+        "Insight"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Scythe of black sand",
+      "Six folded mission reports",
+      "Ink-stained copy of the contract",
+      "Pouch of dark sand"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18pitchblack_0",
+        "name": "Fear Marks • target A",
+        "max": 3,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18pitchblack_1",
+        "name": "Fear Marks • target B",
+        "max": 3,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18pitchblack_2",
+        "name": "Stored Dream tokens",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18pitchblack_3",
+        "name": "Blueprint rounds elapsed",
+        "max": 10,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18pitchblack_4",
+        "name": "Nightmare HP lost",
+        "max": 144,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Nightmare Weaver\",\"Waking Terror and Fear Marks\"]",
+      "[\"Nightmare Weaver\",\"Dream Token\"]",
+      "[\"Nightmare Weaver\",\"Nightmare Shikigami\"]",
+      "[\"Nightmare Weaver\",\"Exile Thought\"]",
+      "[\"Nightmare Weaver\",\"Stored Dream tokens\"]",
+      "[\"Nightmare Weaver\",\"Maximum: Nightmare Incarnate\"]"
+    ]
+  }
+}

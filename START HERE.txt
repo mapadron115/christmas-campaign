@@ -7,6 +7,26 @@ Extract the whole folder first. Keep this pack private. The GM screen, builder
 and full player PDF contain reveals. Give the players one handout at a time.
 
 
+THE CAMPAIGN WEBSITE
+
+Open index.html for the player entrance and the GM desk. The spoiler
+warning helps with accidental reveals. Files on GitHub are public.
+Send online handouts with Copy link on the live site. File links copied
+from a local folder only work on that computer.
+
+Open soundboard.html on your GM display. Keys 1 through 4 play the crash,
+radio click, clash and train horn. Esc stops all sounds. The soundboard
+starts silent and remembers its volume on this device.
+
+The Characters tab lists 18 level 18 builds. Open a sheet and expand GM
+notes for the first turn and printed encounter rule. Click Favorites for
+six pinned actions. The dropdown switches characters. For a paper copy
+print the matching page of pdf/Cast-at-the-table.pdf.
+
+Use GM 20 for the two original level 20 bosses. On GM 22 the four Penguins
+share one assist. Choose a full character turn or the printed role for any
+one NPC. Do not add extra turns to the printed finale.
+
 THE PROJECTED TABLE
 
 Open Artist-Maps/Projector.html with a desktop browser. Use the Projector
@@ -121,7 +141,7 @@ The local builder also works offline. Export changed sheets before moving
 the file or clearing browser data.
 
 Table rulings
-• The new sheets use 700 refinement and the same starting ability scores
+• The new builds use 700 refinement and the same starting ability scores
   as Kirai, redistributed by role. Christmas Spirit is self-contained on
   GM 6 and P02. Use those rules throughout this draft.
 • Nao's ordinary technique claps on Nao's turn are free. An interrupt uses

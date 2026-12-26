@@ -1,0 +1,199 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18tooth",
+    "name": "Tooth",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Support Specialist",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 15,
+      "CON": 16,
+      "INT": 17,
+      "WIS": 18,
+      "CHA": 12
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "INT"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 15,
+      "CON": 16,
+      "INT": 18,
+      "WIS": 20,
+      "CHA": 12
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "14": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "14": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Mental Fortress",
+      "8": "Architect of Thought",
+      "12": "Unraveler",
+      "14": "Healer",
+      "16": "Alert"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Support Specialist",
+      "2": "Support Specialist",
+      "3": "Support Specialist",
+      "4": "Support Specialist",
+      "5": "Support Specialist",
+      "6": "Support Specialist",
+      "7": "Support Specialist",
+      "8": "Support Specialist",
+      "9": "Support Specialist",
+      "10": "Support Specialist",
+      "11": "Support Specialist",
+      "12": "Support Specialist",
+      "13": "Support Specialist",
+      "14": "Support Specialist",
+      "15": "Support Specialist",
+      "16": "Support Specialist",
+      "17": "Support Specialist",
+      "18": "Support Specialist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e129",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "window",
+    "backgroundFeat": "Simple Domain",
+    "backgroundTool": "Calligrapher’s Tools",
+    "backgroundEquipment": [
+      "Set of fine clothes for work",
+      "A pair of cursed glasses that let you see curses",
+      "Calligrapher’s tools",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "just",
+    "feats": [],
+    "tools": [
+      "Calligrapher’s Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE GUARDIANS   /   LEVEL 18\n\nAsk before you look. Lark’s unopened letter is a decision for Lark. Tooth can keep the paper safe without taking the choice away.\n\nFIRST TURN   /   Use Telepath with a willing subject within 60 ft and a shared language. Spending your action on the read can earn one Thought. Record only the present intention. It expires at the end of their next turn. The spell cannot recover the answer to the drawer puzzle.\n\nNEXT DECISION   /   Keep your reaction and 3 CE free for Unsummon when a construct or summon appears within 60 ft. Contest the creator’s CE. On your turn, use Mastered Reverse Technique at 35 HP per CE for a valid patient, respecting range, reserve and the two free-action uses.\n\nKEEP TRACK   /   Start at zero Thought after a long rest. Intelligence 18 and PB six give a ceiling of ten. Each trigger pays once per turn. One failed hostile save pays once. Do not also claim the willing-read trigger for it.\n\nPRINTED SCENE   /   At count 10, heal an ally 4d8 + 6 HP, end one frightened, charmed or poisoned condition and let them repeat a save against an ongoing mental effect. If fallen, one creature within 60 ft makes Wis DC 20 or loses reactions and subtracts 1d4 from its next save through its next turn. Give Lark the unopened letter and wait for permission. If fallen, use AC 20, 125 HP and +10 saves. A PC who remembers this Guardian can spend a reaction for advantage on a save against them. An adjacent action offering the missing choice or an action within 30 ft spending three pooled matching Spirit points restores a living friend. They can help from the next friendly window.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Support Specialist": [
+        "Medicine",
+        "Insight"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Four brass seals",
+      "Letter folded shut",
+      "Healer’s pouch",
+      "Cotton gloves",
+      "Feather pen"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18tooth_0",
+        "name": "Thought held",
+        "max": 10,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18tooth_1",
+        "name": "Free heals this turn",
+        "max": 2,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18tooth_2",
+        "name": "Memories assist used",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Mind Sculptor\",\"Telepath\"]",
+      "[\"Mind Sculptor\",\"Unsummon\"]",
+      "[\"Mind Sculptor\",\"Thought\"]",
+      "[\"Mind Sculptor\",\"Record an intention\"]",
+      "[\"Support Specialist\",\"Mastered Reverse Technique\"]",
+      "[\"Mind Sculptor\",\"Illusory Double\"]"
+    ]
+  }
+}

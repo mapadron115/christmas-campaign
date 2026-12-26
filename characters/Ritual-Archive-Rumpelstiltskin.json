@@ -1,0 +1,216 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18rumpelstiltskin",
+    "name": "Rumpelstiltskin",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Strategist",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 17,
+      "WIS": 15,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "INT"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 18,
+      "WIS": 15,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "6": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "10": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "6": "feat",
+      "8": "feat",
+      "10": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Forcible Confession",
+      "6": "Cunning Judicator",
+      "8": "Alert",
+      "10": "Barrier Intruder",
+      "12": "Simple Domain",
+      "16": "Cursed Enhancement"
+    },
+    "classChoices": {
+      "Strategist": {
+        "modifications": {
+          "2": [
+            "Subtle Technique",
+            "Distant Technique"
+          ],
+          "10": [
+            "Heightened Technique"
+          ],
+          "17": [
+            "Empowered Technique"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Strategist",
+      "2": "Strategist",
+      "3": "Strategist",
+      "4": "Strategist",
+      "5": "Strategist",
+      "6": "Strategist",
+      "7": "Strategist",
+      "8": "Strategist",
+      "9": "Strategist",
+      "10": "Strategist",
+      "11": "Strategist",
+      "12": "Strategist",
+      "13": "Strategist",
+      "14": "Strategist",
+      "15": "Strategist",
+      "16": "Strategist",
+      "17": "Strategist",
+      "18": "Strategist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e257",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "genius",
+    "backgroundFeat": "2000 IQ",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "One letter of recommendation passed down to you from someone of importance",
+      "1 Blank Scroll",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "disgraced-one",
+    "feats": [],
+    "tools": [],
+    "notes": "THE FORTY-EIGHTH HOUR   /   OPPOSITION   /   LEVEL 18\n\nOffer the short version first. If someone asks for the next page, turn it over in full view. It bears the same date.\n\nFIRST TURN   /   State a concrete, enforceable offer aloud. For Binding Vow, spend a bonus action and 0 CE within 30 ft of an opponent who can hear and understand. State both losses, duration, gain and the complete breach penalty. Follow the printed contest before treating the contract as active.\n\nNEXT DECISION   /   With Passage, surrender reactions and ask the opponent to surrender opportunity attacks. Both must have the options to lose. A pushed creature has not deliberately broken its promise. Check the declared breach before resolving the forbidden act.\n\nKEEP TRACK   /   Write the two restrictions beside the named opponent. Track Retrial and Reconsideration separately. The latter spends an action to end one active vow harmlessly once per long rest. It creates no retroactive penalty.\n\nPRINTED SCENE   /   At count 10, use AC 18, HP 105 and +9 saves. Two visible enemies each pay 3 CE or take 4d8 psychic. Expose the impossible return date with an action and DC 18 Investigation or Persuasion. The draft or unused receipt succeeds automatically. He destroys his copy and leaves.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Strategist": [
+        "History",
+        "Investigation"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Brass stamp",
+      "Two identical calendar pages",
+      "Receipt book",
+      "A pen with a split nib"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18rumpelstiltskin_0",
+        "name": "Retrial spent",
+        "max": 1,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18rumpelstiltskin_1",
+        "name": "Reconsideration spent",
+        "max": 1,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18rumpelstiltskin_2",
+        "name": "Impossible date exposed",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Contractual Recreation\",\"Binding Vow\"]",
+      "[\"Contractual Recreation\",\"Four offers\"]",
+      "[\"Contractual Recreation\",\"Breach\"]",
+      "[\"Contractual Recreation\",\"Retrial\"]",
+      "[\"Contractual Recreation\",\"Reconsideration\"]",
+      "[\"Contractual Recreation\",\"Theft-Proof\"]"
+    ]
+  }
+}

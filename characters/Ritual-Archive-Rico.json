@@ -1,0 +1,193 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18rico",
+    "name": "Rico",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Juggernaut",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 16,
+      "DEX": 15,
+      "CON": 17,
+      "INT": 12,
+      "WIS": 18,
+      "CHA": 10
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "CON"
+    },
+    "abilities": {
+      "STR": 16,
+      "DEX": 15,
+      "CON": 18,
+      "INT": 12,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Grenadier Gauntlets",
+      "8": "AP Shot: Auto-Cannon",
+      "12": "Point-Blank",
+      "16": "Final Howitzer"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Juggernaut",
+      "2": "Juggernaut",
+      "3": "Juggernaut",
+      "4": "Juggernaut",
+      "5": "Juggernaut",
+      "6": "Juggernaut",
+      "7": "Juggernaut",
+      "8": "Juggernaut",
+      "9": "Juggernaut",
+      "10": "Juggernaut",
+      "11": "Juggernaut",
+      "12": "Juggernaut",
+      "13": "Juggernaut",
+      "14": "Juggernaut",
+      "15": "Juggernaut",
+      "16": "Juggernaut",
+      "17": "Juggernaut",
+      "18": "Juggernaut"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e535",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Enhancement",
+    "backgroundTool": "Thieves’ Tools",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "rush",
+    "feats": [],
+    "tools": [
+      "Thieves’ Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE PENGUINS   /   LEVEL 18\n\nPoint to the wall. Wait for Skipper’s nod. Give the passengers just enough time to cover their ears.\n\nFIRST TURN   /   Gain one Sweat at the start of a real initiative turn. Use Blast Dash as a bonus action for 1 CE to move 30 ft straight without provoking. Spend 2 CE on Explosion against one target within 30 ft or in a 15-ft cone. At level 18 it deals 3d6 fire, plus 1d6 per Sweat you commit before damage. Dexterity halves.\n\nNEXT DECISION   /   If a friendly is in the cone, switch to the single-target version or reposition. For a clear lane use AP Shot, 3 CE in a 60-by-5-foot line. Reserve Howitzer Impact for an empty landing area.\n\nKEEP TRACK   /   The grenadier gauntlets start combat with two Sweat and raise the maximum to twelve. Taking actual damage awards one, at most once per turn. Tick it up on a new enemy turn, never per hit. Do not count a burst and its Cluster replacement twice.\n\nPRINTED SCENE   /   At count 10 the four Penguins share one radio assist. Spend it to remove every toy squad, unless the crew already held a rescue deadline for four hours. One call covers all four Penguins.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Juggernaut": [
+        "Athletics",
+        "Survival"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Insulated gauntlets",
+      "Breach chalk",
+      "Safety goggles",
+      "Rolled-up evacuation map"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18rico_0",
+        "name": "Sweat held",
+        "max": 12,
+        "rest": "long"
+      },
+      {
+        "id": "trk_winter_c48l18rico_1",
+        "name": "Gained Sweat from damage this turn",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18rico_2",
+        "name": "Team radio assist spent",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Explosion\",\"Explosion and Blast Dash\"]",
+      "[\"Explosion\",\"AP Shot\"]",
+      "[\"Explosion\",\"Howitzer Impact\"]",
+      "[\"Feat (Lv 4)\",\"Grenadier Gauntlets\"]",
+      "[\"Explosion\",\"Growing Arsenal\"]",
+      "[\"Explosion\",\"Cluster\"]"
+    ]
+  }
+}

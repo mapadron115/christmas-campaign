@@ -1,0 +1,201 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48l18jackfrost",
+    "name": "Jack Frost",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Scout",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 17,
+      "CON": 15,
+      "INT": 12,
+      "WIS": 16,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "DEX"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 18,
+      "CON": 15,
+      "INT": 12,
+      "WIS": 16,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Iceshape",
+      "8": "Permafrost",
+      "12": "Frostbite",
+      "16": "Maximum: Shatter"
+    },
+    "classChoices": {
+      "Scout": {
+        "evasion": {
+          "15": [
+            "Constitution"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Scout",
+      "2": "Scout",
+      "3": "Scout",
+      "4": "Scout",
+      "5": "Scout",
+      "6": "Scout",
+      "7": "Scout",
+      "8": "Scout",
+      "9": "Scout",
+      "10": "Scout",
+      "11": "Scout",
+      "12": "Scout",
+      "13": "Scout",
+      "14": "Scout",
+      "15": "Scout",
+      "16": "Scout",
+      "17": "Scout",
+      "18": "Scout"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e016",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Energy Perception",
+    "backgroundTool": "Thieves’ Tools",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "free",
+    "feats": [],
+    "tools": [
+      "Thieves’ Tools"
+    ],
+    "notes": "THE FORTY-EIGHTH HOUR   /   THE GUARDIANS   /   LEVEL 18\n\nThe bell wants one more game. Jack wants someone to say that he may stop. Watch the child under the ice before looking at the whistle.\n\nFIRST TURN   /   Use Ice Creation as your action for 1 CE. Aim the 10-ft cone away from the skaters. Dexterity saves against 5d10 cold and restraint. A success halves the damage and avoids restraint. A trapped creature can try a Strength save at the beginning of its turns.\n\nNEXT DECISION   /   Once the shoreline is clear, place Frost Calm within 60 ft for 4 CE. Its 30-ft radius catches friends too. Use it across the pursuit route, then retreat toward the lamp. Keep a clear square beside Eli.\n\nKEEP TRACK   /   Move a marker to each trapped target. Track when it saves and remove the ice condition when it escapes. Extreme Cold does not stack with itself. Ice Fall costs 8 CE and leaves you prone until the start of your next turn.\n\nPRINTED SCENE   /   At count 10, move two willing allies up to 30 ft each without provoking and join their starting points with a ramp, or reveal the tether. If fallen, fire two snowballs at +12 within 120 ft, 3d8 + 6 cold each. Halve one hit target’s speed through its next turn. Call time and wait for the staff to lower. If fallen, use AC 20, 125 HP and +10 saves. A PC who remembers this Guardian can spend a reaction for advantage on a save against them. An adjacent action offering the missing choice or an action within 30 ft spending three pooled matching Spirit points restores a living friend. They can help from the next friendly window.\n\nChoose this full sheet or the printed role for this encounter. Never grant both sets of actions. The Archive build uses human sorcerer statistics for the named character. Its appearance is unchanged.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Scout": [
+        "Acrobatics",
+        "Survival"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Crooked staff",
+      "Brass whistle",
+      "Skate lace with a blue knot",
+      "Twelve scratched coins"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_winter_c48l18jackfrost_0",
+        "name": "Ice restraints • tally",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18jackfrost_1",
+        "name": "Pond snowballs remaining",
+        "max": 12,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_winter_c48l18jackfrost_2",
+        "name": "Fun assist used",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "uses": {},
+    "actionStars": [
+      "[\"Ice Formation\",\"Ice Creation\"]",
+      "[\"Ice Formation\",\"Frost Calm\"]",
+      "[\"Ice Formation\",\"Ice Fall\"]",
+      "[\"Feat (Lv 8)\",\"Permafrost\"]",
+      "[\"Ice Formation\",\"Domain Expansion: White Abyss\"]",
+      "[\"Feat (Lv 16)\",\"Maximum: Shatter\"]"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+﻿THE FORTY-EIGHTH HOUR    /    TABLE ATLAS
+GM KEY    •    Keep this list off the projection.
+
+Maps created using assets from Forgotten Adventures.
+https://www.forgotten-adventures.net/
+https://www.forgotten-adventures.net/live-gallery/
+
+Open Projector.html beside the Clean and Thumbnails folders.
+If you are using a ZIP file, extract the entire folder before opening it.
+
+Use Clean with a physical grid, or With-grid on a bare table. Each 144-pixel
+square covers five feet. Size one square to a miniature base or a ruler.
+The clock is a travel chart, so it has no grid. Letters run left to right
+from A. Numbers run from 1 at the top. The map sequence follows the sample
+route. The group can answer the four calls in any order.
+
+Two displays    Win + P then Extend. Move the player window to the projector.
+Click the player window for full screen. Preview on the GM screen. Enter sends.
+Mirrored setup    Choose Project directly. The keys work immediately.
+Keep this key and the atlas gallery off the player display.
+
+1–9 scenes 1–9    0 hall    W workshop    J January    Space change scene state
+C ruler    G grid    B blackout    F full screen in the player window
+− and + size    Arrows pan    R rotate    Z center    A fit all    V fit scene
+Comma and period adjust brightness. [ and ] adjust elapsed hours on map 2.
+L cycles the train on 5. X cycles the boxes on W. Both start off for minis.
+
+D opens or closes the detail on 5, 9 or 0. In GM controls press Enter to send.
+5   [ and ] change the number of carriage seats. A fits the room and tray.
+9   [ lifts the hall roof. ] lifts the workshop roof. Repeat to put them back.
+0   [ drops the west screen. ] drops the east screen. Repeat to restore.
+Use D to return to the parent map. Switching details costs no game time.
+
+01   The common room    /    GM 3–4    /    15 x 10
+Set one miniature beside each chair. Switch to Unwrapped after the first present opens. The four panes face north.
+    Six parcels    01-The-Common-Room-15x10.jpg
+    Unwrapped    01-The-Common-Room-After-15x10.jpg
+
+02   Frost compass    /    GM 4–5
+The dial counts elapsed hours. Begin at H2 after the council. The home deadlines shown are the standard ones. Apply favors in your ledger. This chart fits the screen independently of the miniature scale.
+    Journey    02-Frost-Compass-20x12.jpg
+
+03   Burgess Pond    /    GM 8–9    /    19 x 11
+The lamp at C6, hole at J6 and bell at Q6 sit seven squares apart. Put six skaters on the etched ring. Use twelve coins off the ice for the game.
+    Intact    03-Burgess-Pond-19x11.jpg
+    Broken ring    03-Burgess-Pond-Broken-19x11.jpg
+
+04   Last Post    /    GM 7    /    18 x 11
+The signal stands at G3. Set three couriers at H5, I6 and J5. The letter is near I2. Switch to Clear road once the traffic is out of play.
+    Traffic    04-Last-Post-18x11.jpg
+    Clear road    04-Last-Post-Clear-18x11.jpg
+
+05   The Warren    /    GM 10–11    /    20 x 8
+Place the five painters on the west bank, the Egg at O2 and Bunny at S5. The train starts at Q5 and boards at C5. The bridge fills G5–L5. Keep the train off for a physical model.
+    Gap    05-The-Warren-20x8.jpg
+    Repaired    05-The-Warren-Repaired-20x8.jpg
+
+06   Palace of Teeth    /    GM 12–13    /    19 x 11
+D6, J6 and P6 are the three balcony centers. Each crossing spans 30 ft and costs 15 ft on a golden path. Use P8 in pairs. Bring out P7 at the drawers.
+    Galleries    06-Palace-of-Teeth-19x11.jpg
+
+07   Boxing Day Exchange    /    GM 7    /    17 x 10
+Use the empty sleigh on an ordinary journey. Reveal the three tills for the second mail stop. Each pair gets one till, at E4, I4 or M4.
+    In flight    07-Boxing-Day-Exchange-In-Flight-17x10.jpg
+    Three tills    07-Boxing-Day-Exchange-17x10.jpg
+
+08   The golden ship    /    GM 14–15    /    20 x 12
+Sun above, moon below. In rows 4 and 10 the sleeping deck, mast and doorway align along G, L and Q. Each stretch is 25 ft. The door is 15 ft up. Keep P10 with the dream crew.
+    Two decks    08-The-Golden-Ship-20x12.jpg
+
+09   Northbound crossing    /    GM 18    /    20 x 11
+Approach from the south. The bridge leads to the north doors. This is a stretch of the journey. Apply the crossing cost just once, including the optional hall.
+    The bridge    09-The-Northbound-Crossing-20x11.jpg
+
+10   Sorting Hall    /    GM 16–17, 26    /    20 x 11
+Players start at I11–L11. The plates at D6 and Q6 hold the shutter open. F6 is the horse and R5 the tin. Stage the defenders from GM 16 only when visible.
+    Shutter down    10-Sorting-Hall-20x11.jpg
+    Shutter up    10-Sorting-Hall-Open-20x11.jpg
+
+11   The workshop    /    GM 18–22    /    20 x 20
+Press D10, globe K10, harness Q10. Lamps I17 and O17. Stranded painters at K19. Corners stand 10 ft high. The Domain keeps every fixture and miniature in place.
+    Workshop    11-The-Workshop-20x20.jpg
+    Snow Globe Domain    11-The-Workshop-Globe-20x20.jpg
+
+12   A letter in January    /    GM 23    /    15 x 10
+Return each miniature to the table in the opening room. The last P13 strip goes out now. Ask about the opening gifts in reverse order.
+    Home again    12-January-15x10.jpg
+
+ROOM DETAILS    /    See the Room-details folder.
+
+
+05A   Carriage    /    GM 10–11
+Set one coin per passenger. Start with four seats, or three from H21 before favors. A lost seat leaves a dark hole. Pulling the dividers or defeating the Egg restores all six. The cab is for the driver. This tray measures capacity, not distance.
+   2 seats   05A-Carriage-2-seats.jpg
+   3 seats   05A-Carriage-3-seats.jpg
+   4 seats   05A-Carriage-4-seats.jpg
+   5 seats   05A-Carriage-5-seats.jpg
+   6 seats   05A-Carriage-6-seats.jpg
+
+09A   Pole plan    /    GM 18
+North points right. The first doors lead to the Sorting Hall, then the workshop. Lift either roof when that room is visible. If you skip the optional hall, uncover only the workshop. This overview changes no travel time. Return to the room for miniatures.
+   Both roofs on   09A-Pole-Approach.jpg
+   Hall revealed   09A-Pole-Sorting.jpg
+   Workshop revealed   09A-Pole-Workshop.jpg
+   Both revealed   09A-Pole-Interior.jpg
+
+10A   Rafters    /    GM 16–17, 26
+Reveal only once the party spots the perch. The same squares stay below. Nao’s 10 ft square is J5–K6, 15 ft above the belt. The panels at I7–J7 and K7–L7 break separately. Keep the floor pieces in place and use a raised base or a spare counter above them.
+   Both panels   10A-Rafters-Both.jpg
+   West panel down   10A-Rafters-West-down.jpg
+   East panel down   10A-Rafters-East-down.jpg
+   Panels down   10A-Rafters-Open.jpg
+
+Encounter layouts, lighting, puzzles and heraldry were designed for this session.
+Maps created using assets from Forgotten Adventures.
+https://www.forgotten-adventures.net/
+This personal tabletop set contains flattened maps. Source assets remain with their artists.
+The maps were assembled as layered Tiled maps and rendered with Tiled 1.12.2.
+https://www.mapeditor.org/
+https://doc.mapeditor.org/en/latest/manual/export-image/
+
+Additional texture library from Poly Haven, licensed under CC0.
+https://polyhaven.com/license
+
+Old Wooden Floor 02  /  Charlotte Baglioni, Jenelle van Heerden
+https://polyhaven.com/a/old_wooden_floor_02
+
+Wood Floor Deck  /  Dimitrios Savva
+https://polyhaven.com/a/wood_floor_deck
+
+Dark Wooden Planks  /  Amal Kumar
+https://polyhaven.com/a/dark_wooden_planks
+
+Herringbone Parquet  /  Jenelle van Heerden, Sergej Majboroda
+https://polyhaven.com/a/herringbone_parquet
+
+Oak Wood Planks  /  Dimitrios Savva
+https://polyhaven.com/a/oak_wood_planks
+
+Wooden Floor 02  /  Charlotte Baglioni, Rico Cilliers
+https://polyhaven.com/a/wooden_floor_02
+
+Wood Planks Dirt  /  Rob Tuytel
+https://polyhaven.com/a/wood_planks_dirt
+
+Snow 02  /  Rob Tuytel
+https://polyhaven.com/a/snow_02
+
+Snow 03  /  Rob Tuytel
+https://polyhaven.com/a/snow_03
+
+Asphalt Snow  /  eye-candy.xyz
+https://polyhaven.com/a/asphalt_snow
+
+Cobblestone Floor 03  /  Rob Tuytel
+https://polyhaven.com/a/cobblestone_floor_03
+
+Cobblestone Floor 08  /  Rob Tuytel
+https://polyhaven.com/a/cobblestone_floor_08
+
+Grey Roof Tiles 02  /  Rob Tuytel
+https://polyhaven.com/a/grey_roof_tiles_02
+
+Roof Slates 02  /  Rob Tuytel
+https://polyhaven.com/a/roof_slates_02
+
+Dark Rock 02  /  Amal Kumar
+https://polyhaven.com/a/dark_rock_02
+
+Marble 01  /  Rob Tuytel
+https://polyhaven.com/a/marble_01
+
+Black Oak Veneer  /  Jenelle van Heerden
+https://polyhaven.com/a/black_oak_veneer
+
+Metal Plate 02  /  Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+
+Quatrefoil Jacquard Fabric  /  colormass, Rico Cilliers
+https://polyhaven.com/a/quatrefoil_jacquard_fabric
+
+Grey Plaster 02  /  Rob Tuytel
+https://polyhaven.com/a/grey_plaster_02
+
+Aerial Rocks 01  /  Rob Tuytel
+https://polyhaven.com/a/aerial_rocks_01
+
+Coast Sand 02  /  Rob Tuytel
+https://polyhaven.com/a/coast_sand_02
+
+Rusty Metal Sheet  /  Amal Kumar
+https://polyhaven.com/a/rusty_metal_sheet

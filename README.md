@@ -1,1 +1,14 @@
-# christmas-campaign
+# The Forty-Eighth Hour
+
+[A very cursed Christmas](https://mapadron115.github.io/christmas-campaign/) for six level 18 sorcerers. The site is static and the player entrance works without an account.
+
+* [Player handouts](https://mapadron115.github.io/christmas-campaign/#handouts) — share a single letter, puzzle or board with its Copy link button.
+* [GM desk](https://mapadron115.github.io/christmas-campaign/#gm) — adventure reader, ledger, characters, maps and print books.
+* [Soundboard](https://mapadron115.github.io/christmas-campaign/soundboard.html) — play individual cues with 1–4, Q–R or A–F. Escape stops all sounds.
+* [Offline edition](https://github.com/mapadron115/christmas-campaign/releases/latest) — extract the complete archive and open index.html in a desktop browser.
+
+The GM prompt is a spoiler warning. Files in this repository are public. Character edits and table state stay in each browser. Save or export changes before switching devices. For a projected game, choose an extended desktop and send only the projector's player window to the table.
+
+## Credits
+
+Cover print by [Kawase Hasui, 1929](https://commons.wikimedia.org/wiki/File:Kawase_Hasui-No_Series-Snowy_Inokashira_Benten.jpg). Maps created using assets from [Forgotten Adventures](https://www.forgotten-adventures.net/), rendered with Tiled. See [map and typography credits](assets/credits.txt) and [CC0 recordings](assets/sfx/credits.txt). Audio clips were trimmed and mixed for this adventure. Cross-references to the [Ritual Archive](https://mapadron115.github.io/JJK-D-D-Library/) open the main rules site.

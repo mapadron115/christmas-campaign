@@ -1,0 +1,198 @@
+{
+  "sheet": {
+    "id": "c48h04kirairenshi",
+    "name": "Kirai Renshi",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Strategist",
+    "ceAbility": "WIS",
+    "abilityMethod": "dice",
+    "abilityBase": {
+      "CHA": 10,
+      "WIS": 18,
+      "CON": 17,
+      "STR": 16,
+      "INT": 12,
+      "DEX": 15
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Beginner Cursed Energy",
+      "p0": "WIS",
+      "p1": "CON"
+    },
+    "abilities": {
+      "STR": 16,
+      "DEX": 15,
+      "CON": 18,
+      "INT": 12,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "6": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "10": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "6": "feat",
+      "8": "feat",
+      "10": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Two Deaths Foretold",
+      "6": "Living Architecture",
+      "8": "Measured Velocity",
+      "10": "Black Sun Dominion",
+      "12": "Cursed Technique Reversal",
+      "16": "Refined Domain"
+    },
+    "classChoices": {
+      "Strategist": {
+        "modifications": {
+          "2": [
+            "Empowered Technique",
+            "Quickened Technique"
+          ],
+          "10": [
+            "Twinned Technique"
+          ],
+          "17": [
+            "Seeking Technique"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Strategist",
+      "2": "Strategist",
+      "3": "Strategist",
+      "4": "Strategist",
+      "5": "Strategist",
+      "6": "Strategist",
+      "7": "Strategist",
+      "8": "Strategist",
+      "9": "Strategist",
+      "10": "Strategist",
+      "11": "Strategist",
+      "12": "Strategist",
+      "13": "Strategist",
+      "14": "Strategist",
+      "15": "Strategist",
+      "16": "Strategist",
+      "17": "Strategist",
+      "18": "Strategist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e481",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "hard-worker",
+    "backgroundFeat": "Dual Wielder",
+    "backgroundTool": "",
+    "backgroundEquipment": [
+      "Set of body weights that weigh 50+ pounds (for each part of your body)",
+      "3 books containing training strategies",
+      "Training gi",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "professional",
+    "feats": [
+      "Bottomless Cursed Energy",
+      "Immense Cursed Energy",
+      "Cursed Energy Perception",
+      "Cursed Enhancement",
+      "Cursed Imbuement",
+      "Curse Enhanced Body",
+      "Cursed Energy Slash",
+      "Improved Cursed Energy Output",
+      "Cursed Energy Trait",
+      "Cursed Energy Trait Mastery",
+      "Cursed Projectiles",
+      "One In A Billion",
+      "Chanting",
+      "Blessed by Black Sparks",
+      "Basic Curtain",
+      "Barrier Intruder",
+      "Falling Blossom Emotion",
+      "Simple Domain"
+    ],
+    "tools": [],
+    "notes": "",
+    "ceBonus": 60,
+    "refinement": 1000,
+    "manuscripts": [],
+    "classSkills": {
+      "Strategist": [
+        "Medicine",
+        "Investigation"
+      ]
+    },
+    "expertise": [],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [],
+    "cursedTools": [],
+    "trackers": [],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null,
+    "featChoices": {
+      "asi-16": {
+        "feat": "Refined Domain",
+        "picks": [
+          "Severe Danification"
+        ]
+      }
+    }
+  },
+  "trackers": {},
+  "format": "ritual-archive-character-1"
+}

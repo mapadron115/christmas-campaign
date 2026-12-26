@@ -1,0 +1,134 @@
+﻿THE FORTY-EIGHTH HOUR
+Christmas one-shot  /  GM copy  /  Table edition  /  Draft 04
+
+Six level 18 sorcerers. Six hours at the table. Forty-eight hours on the clock.
+
+Extract the whole folder first. Keep this pack private. The GM screen, builder
+and full player PDF contain reveals. Give the players one handout at a time.
+
+
+THE PROJECTED TABLE
+
+Open Artist-Maps/Projector.html with a desktop browser. Use the Projector
+button on the GM screen to open that same tool. No server or network is needed.
+Keep the entire Artist-Maps folder together, including Room-details.
+
+For a private GM screen press Win + P, choose Extend, then Open GM controls.
+Choose Open player window and drag that window to the projector. Click it
+to go full screen. Select maps privately and press Enter to send one.
+For a mirrored projector choose Project directly and use the keyboard.
+
+Size the five-square ruler with minus and plus. At one inch per square, the
+gold bar should measure five inches. The largest room needs 20 by 20 inches.
+If a measured grid will not fit, try a smaller common scale or pan the map.
+Do this before placing minis. One square always represents five feet.
+
+Use Space to change a scene. B blacks out the player view. G switches the
+grid on and off. C switches between the map and calibration. Keep the GM
+map key, scene gallery and handout list off the projector.
+
+Press D on 5 for carriage seats, 9 for the Pole plan or 0 for the rafters.
+Use [ and ] to change capacity, roofs or panels. Press D to return.
+Print Artist-Maps/GM Map Guide.pdf double-sided for the keys and room plan.
+
+The three interactive player maps use this artwork in the unpacked folder.
+An individual handout sent by itself, or made via Save copy, uses its own
+self-contained diagram. The printed books keep their original tactical keys.
+
+TEN MINUTES BEFORE PLAY
+
+1. Open The-Forty-Eighth-Hour-GM-Screen.html in a browser. Read GM 2, then
+   glance at 1 for pacing and 5 for the journey. The route belongs to the
+   party. Run the two roadside scenes after the first and third stops.
+
+2. Open Ledger. Start at H0 on December 23 at 8 p.m. Track time on arrival,
+   favors and clues. Save the last twenty real minutes for January. If time
+   runs short, go straight to the contract in the hall or skip that scene.
+
+3. Give each player a letter and a Spirit sheet. Ask for one future plan.
+   Note a detail of the walk home. At the council, let the players decide
+   which of the four windows to answer first.
+
+For paper play, use the two files in pdf. Print GM 24–26 for the table behind
+your screen. Print six copies of P2 and one of every other player page.
+Separate P3, P4, P8, P10 and P13 into cards. Bring 12 coins, six passenger
+markers, a train counter, dice and pencils. Letter size, single-sided.
+
+For digital play, pick Handouts, then a page and, where offered, a single
+card. Open it in a separate tab or save it. The 31 ready-made files in
+player-handouts do the same job. Share only the selected file or tab.
+Print page includes every card on that page. GM 13 is the private answer key.
+
+
+WHEN TO RELEASE EACH FILE
+
+Opening     P03, one private letter each. P02 is a personal Spirit sheet.
+Council     P01 and all four P04 calls together.
+Jack        P05. Let a player handle the coins. Follow GM 8–9 for the bell.
+Bunny       P06. Set the seat count from GM 10–11. Check Rails ready to lay
+            the bridge. Move the train with the bank buttons. Mark each
+            passenger Aboard or Safely out to take their piece off the map.
+Tooth       P08 cards 1–2 at the balcony, 3–4 with P07 at the drawers and
+            5–6 at the table for two. Trying an order is free. Only turning
+            the key commits a guess.
+Sandy       P09 for both crews. P10 pictures go to the dreamers only, one
+            at a time in any order. Let them draw, act or describe.
+The Pole    P11 on entering the optional hall. P12 at the workshop door.
+            Set Bells left from GM 18, including a late arrival.
+Mail        P13 card 1 at Last Post, 2 at the Exchange, 3 from Tooth and
+            4 after the last bell. Release these only as they come up.
+
+On P06, P11 and P12, select a piece and tap a square, drag, or use arrow keys.
+Use Add piece for weights and revealed figures. Use the list for stacked
+pieces. Enlarge for a small screen. Keep one tab open for the shared map.
+Each handout runs on its own device and starts fresh when reloaded. The GM
+ledger and the defender controls save separately in your browser when local
+storage is available. They do not sync with player files or one another.
+
+For a virtual tabletop, use Artist-Maps/Clean for your own grid, or
+Artist-Maps/With-grid for a visible grid. Set 144 pixels per five feet.
+The matching repaired Warren image replaces the whole background when
+the bridge opens. Optional transparent pieces in maps take one square
+each on the original handout scale. The compass has no grid.
+
+Maps created using assets from Forgotten Adventures.
+https://www.forgotten-adventures.net/
+Layered maps rendered with Tiled. See Artist-Maps/GM map key and credits.txt.
+
+
+FOUR ON THE NIGHT SHIFT
+
+Open defenders from GM 16, 17 or 26, or open characters/Night-Shift-Builder.html.
+Four level 18 defenders are ready. Pick a sheet and choose Favorites.
+The green shortcuts and Trackers spend the same resources. Page 26 gives
+all four profiles, including your existing Malicious Radiance user.
+
+Nao Kurose     Scout  /  Boogie Woogie, awakened Perfect Form
+Mina Akitsu    Support Specialist  /  Bungee Gum
+Gaku Nanase    Warrior  /  Kinetic Imbuement
+
+Prepared room starts after setup. Mina paid 2 CE for two strands. Gaku paid
+4 CE for two charged props. Kirai pays 2 CE for two panels on his own sheet.
+Use early arrival if the party catches them before setup. Keep Kirai at full
+CE in that case. The encounter lasts at most two rounds. Proof, a credible
+bypass or two weighted plates can get the party through without a knockout.
+
+Open Kirai in the campaign builder. His original sheet remains separate.
+To use a character in the main Archive, choose Import backup and pick the
+corresponding JSON from the characters folder at
+https://mapadron115.github.io/JJK-D-D-Library/builder.html
+The local builder also works offline. Export changed sheets before moving
+the file or clearing browser data.
+
+Table rulings
+• The new sheets use 700 refinement and the same starting ability scores
+  as Kirai, redistributed by role. Christmas Spirit is self-contained on
+  GM 6 and P02. Use those rules throughout this draft.
+• Nao's ordinary technique claps on Nao's turn are free. An interrupt uses
+  a reaction and 2 CE. Trading with Mina as Best Friend uses a reaction
+  and 0 CE once a round. The extra hands grant no extra reactions.
+• Use GM 26 for defenses and attacks if the hosted auto-calculations differ.
+  The private builder accounts for the class features, Perfect Form and
+  Mina's mastered healing of 35 HP per CE from a 2,700 HP reserve. On a
+  hosted tracker showing 270 / 20, record the reserve manually.
+

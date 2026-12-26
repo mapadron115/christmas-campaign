@@ -1,0 +1,86 @@
+THE FORTY-EIGHTH HOUR
+
+Kawase Hasui, Snowy Inokashira, Benten, 1929. Woodblock print.
+https://commons.wikimedia.org/wiki/File:Kawase_Hasui-No_Series-Snowy_Inokashira_Benten.jpg
+
+Newsreader and DM Sans are included under the SIL Open Font License. See assets/fonts.
+For the recorded effects, see assets/sfx/credits.txt.
+
+Maps created using assets from Forgotten Adventures.
+https://www.forgotten-adventures.net/
+This personal tabletop set contains flattened maps. Source assets remain with their artists.
+The maps were assembled as layered Tiled maps and rendered with Tiled 1.12.2.
+https://www.mapeditor.org/
+https://doc.mapeditor.org/en/latest/manual/export-image/
+
+Additional texture library from Poly Haven, licensed under CC0.
+https://polyhaven.com/license
+
+Old Wooden Floor 02  /  Charlotte Baglioni, Jenelle van Heerden
+https://polyhaven.com/a/old_wooden_floor_02
+
+Wood Floor Deck  /  Dimitrios Savva
+https://polyhaven.com/a/wood_floor_deck
+
+Dark Wooden Planks  /  Amal Kumar
+https://polyhaven.com/a/dark_wooden_planks
+
+Herringbone Parquet  /  Jenelle van Heerden, Sergej Majboroda
+https://polyhaven.com/a/herringbone_parquet
+
+Oak Wood Planks  /  Dimitrios Savva
+https://polyhaven.com/a/oak_wood_planks
+
+Wooden Floor 02  /  Charlotte Baglioni, Rico Cilliers
+https://polyhaven.com/a/wooden_floor_02
+
+Wood Planks Dirt  /  Rob Tuytel
+https://polyhaven.com/a/wood_planks_dirt
+
+Snow 02  /  Rob Tuytel
+https://polyhaven.com/a/snow_02
+
+Snow 03  /  Rob Tuytel
+https://polyhaven.com/a/snow_03
+
+Asphalt Snow  /  eye-candy.xyz
+https://polyhaven.com/a/asphalt_snow
+
+Cobblestone Floor 03  /  Rob Tuytel
+https://polyhaven.com/a/cobblestone_floor_03
+
+Cobblestone Floor 08  /  Rob Tuytel
+https://polyhaven.com/a/cobblestone_floor_08
+
+Grey Roof Tiles 02  /  Rob Tuytel
+https://polyhaven.com/a/grey_roof_tiles_02
+
+Roof Slates 02  /  Rob Tuytel
+https://polyhaven.com/a/roof_slates_02
+
+Dark Rock 02  /  Amal Kumar
+https://polyhaven.com/a/dark_rock_02
+
+Marble 01  /  Rob Tuytel
+https://polyhaven.com/a/marble_01
+
+Black Oak Veneer  /  Jenelle van Heerden
+https://polyhaven.com/a/black_oak_veneer
+
+Metal Plate 02  /  Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+
+Quatrefoil Jacquard Fabric  /  colormass, Rico Cilliers
+https://polyhaven.com/a/quatrefoil_jacquard_fabric
+
+Grey Plaster 02  /  Rob Tuytel
+https://polyhaven.com/a/grey_plaster_02
+
+Aerial Rocks 01  /  Rob Tuytel
+https://polyhaven.com/a/aerial_rocks_01
+
+Coast Sand 02  /  Rob Tuytel
+https://polyhaven.com/a/coast_sand_02
+
+Rusty Metal Sheet  /  Amal Kumar
+https://polyhaven.com/a/rusty_metal_sheet

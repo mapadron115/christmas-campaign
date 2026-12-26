@@ -1,0 +1,203 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48h04minaakitsu",
+    "name": "Mina Akitsu",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Support Specialist",
+    "ceAbility": "WIS",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 16,
+      "CON": 17,
+      "INT": 15,
+      "WIS": 18,
+      "CHA": 12
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "WIS",
+      "p1": "CON"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 16,
+      "CON": 18,
+      "INT": 15,
+      "WIS": 20,
+      "CHA": 12
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "14": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "14": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Tripwire",
+      "8": "False Floor",
+      "12": "Gum Gag",
+      "14": "Card Return",
+      "16": "Bungee Parachute"
+    },
+    "classChoices": {},
+    "levelData": {},
+    "classLevels": {
+      "1": "Support Specialist",
+      "2": "Support Specialist",
+      "3": "Support Specialist",
+      "4": "Support Specialist",
+      "5": "Support Specialist",
+      "6": "Support Specialist",
+      "7": "Support Specialist",
+      "8": "Support Specialist",
+      "9": "Support Specialist",
+      "10": "Support Specialist",
+      "11": "Support Specialist",
+      "12": "Support Specialist",
+      "13": "Support Specialist",
+      "14": "Support Specialist",
+      "15": "Support Specialist",
+      "16": "Support Specialist",
+      "17": "Support Specialist",
+      "18": "Support Specialist"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e041",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "window",
+    "backgroundFeat": "Simple Domain",
+    "backgroundTool": "Calligrapher’s Tools",
+    "backgroundEquipment": [
+      "Set of fine clothes for work",
+      "A pair of cursed glasses that let you see curses",
+      "Calligrapher’s tools",
+      "Wallet containing $1,000"
+    ],
+    "mindset": "reliable",
+    "feats": [],
+    "tools": [
+      "Calligrapher’s Tools"
+    ],
+    "notes": "“You can have the shutter when I know who’s getting carried out in the morning.”\n\nMINA  /  G   •   The Forty-Eighth Hour, pp. 16–17\n\nBegin by the east rail. Two successful strands already cost 2 CE. One ties Gaku’s suspended tin to the rail. The second anchors overhead. Flick the visible wire before someone crosses. If undetected intruders beat the setup, restore 2 CE to 98 and clear both strands.\n\nTURN ONE  /  Offer the invoice. If a runner pushes past, spend an action and 1 CE to stick a fresh line, +11 vs AC within 60 ft. On a hit use the bonus action to pull them 15 ft, Str 19 negates. Use Gum Gag with that same pull only if a spoken technique endangers someone. A gagged target can spend an action for a Str check vs 19 to break free.\n\nTHE WEB  /  Six active strands, 60 ft stretch. Mark a box per attachment and clear it on release. Contract any number with one bonus action. Sense size, number and direction within 120 ft. A visible strand in this scene has AC 12 and 10 HP. Losing the tin line changes where the prop falls. It does not fire a commanded Charge.\n\nTURN TWO  /  Use Slingshot to send a willing ally along a strand up to 60 ft to contest a switch. A defender standing on W also weighs it down. Step clear of W before the runner reaches E. Attach the line first if needed. Self movement reaches 90 ft. Alternatively spend an action and 1 CE to change the apparent texture of a surface at touch, Investigation 19 sees through. Keep the exit discoverable.\n\nTRIAGE  /  Touch yourself or another creature. Mastered Reverse Technique gives 35 HP per CE, with two free-action uses on your own turn. Reset those boxes at the start of your turn. Reserve 2,700 HP = 18 × (10 + 5) × 5 × 2. The level 10 and 17 features supersede the generic 270 / 20 tracker. If importing into that version, log the reserve manually. Medicine +17. Successful stabilization restores 1 HP.\n\nREACTION  /  Choose one. Catch a falling ally within 60 ft with Bungee Parachute. Spend 3 CE to stay at 1 HP when damage would drop you to 0. Or use Simple Domain for 4 CE against an attack, save effect, spell or opening Domain. Its 10 ft circle has 60 HP, lasts 1 minute and ends on moving, including a swap.\n\nDEFENSE  /  Unarmored AC 18 includes Curse Enhanced Body. Reaction, spend 1–5 CE to add that much to a physical or mental save with RCT. Barrier Technique costs an action and 1–5 CE for 20 HP per CE, resistant to outside damage. Reliable inspiration gives you and up to two allies 42 temporary HP each.\n\nESCALATION  /  Gum Storm, action and 5 CE, covers 60 ft for 1 minute. Hostiles save Str 19 or are restrained, repeating at turn end. Difficult terrain for all except Mina. Bonus action, pull one restrained creature 20 ft. Use only to prevent a collapse or rescue a captive.\n\nPLAYGROUND OF STRINGS  /  The sure-hit sticks hostiles automatically. A 20 ft bonus-action pull still permits a Str save. Expansion at 700 refinement  •  Action, 15 CE, 90 ft, 2 minutes. Domain DC 20, shell AC 18 and 750 HP. Occupy Technique Focus, choose inner or outer resistance and make the other side vulnerable. In your own Domain add eight damage dice once per damaging technique or Domain event. Technique range and area increase by half, durations double. Track 5 rounds of burnout when it falls. Keep this in reserve during the crossing.\n\nSTAND DOWN  /  If the first appeal fails, ask Kirai for his carbon copy and hand it across the line. Invite another player to explain the date. The contract covers one night. Proof that tomorrow repeats ends the job. Let the group cross at once. Otherwise stop at the shutter or the end of round two.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Support Specialist": [
+        "Medicine",
+        "Arcana"
+      ]
+    },
+    "expertise": [
+      "Medicine"
+    ],
+    "featSkills": {},
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Red folding rescue knife",
+      "Canvas first-aid satchel and gauze",
+      "Weighted rescue ring and two door wedges",
+      "Copy pencil and the receipt book for the night shift"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_gum",
+        "name": "Active strands",
+        "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_rct",
+        "name": "Free heals this turn",
+        "max": 2,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_dome",
+        "name": "Simple Domain active",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null
+  },
+  "trackers": {
+    "ce": 96,
+    "uses": {
+      "trk_gum": 2
+    },
+    "actionStars": [
+      "[\"Bungee Gum & Texture Surprise\",\"Bungee Gum\"]",
+      "[\"Bungee Gum & Texture Surprise\",\"Slingshot\"]",
+      "[\"Bungee Gum & Texture Surprise\",\"Web of Strings\"]",
+      "[\"Support Specialist\",\"Mastered Reverse Technique\"]",
+      "[\"Feat (Lv 16)\",\"Bungee Parachute\"]",
+      "[\"Bungee Gum & Texture Surprise\",\"Prosthetic Gum\"]"
+    ]
+  }
+}

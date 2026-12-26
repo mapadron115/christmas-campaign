@@ -1,0 +1,215 @@
+{
+  "format": "ritual-archive-character-1",
+  "sheet": {
+    "id": "c48h04naokurose",
+    "name": "Nao Kurose",
+    "player": "GM",
+    "level": 18,
+    "ancestry": "human",
+    "heritage": "sorcerer",
+    "cls": "Scout",
+    "ceAbility": "CHA",
+    "abilityMethod": "manual",
+    "abilityBase": {
+      "STR": 10,
+      "DEX": 17,
+      "CON": 16,
+      "INT": 12,
+      "WIS": 15,
+      "CHA": 18
+    },
+    "ancestryPicks": {
+      "sorcererFeat": "Curse Enhanced Body",
+      "p0": "CHA",
+      "p1": "DEX"
+    },
+    "abilities": {
+      "STR": 10,
+      "DEX": 18,
+      "CON": 16,
+      "INT": 12,
+      "WIS": 15,
+      "CHA": 20
+    },
+    "asi": {
+      "4": [
+        "STR",
+        "STR"
+      ],
+      "8": [
+        "STR",
+        "STR"
+      ],
+      "12": [
+        "STR",
+        "STR"
+      ],
+      "16": [
+        "STR",
+        "STR"
+      ]
+    },
+    "asiMode": {
+      "4": "feat",
+      "8": "feat",
+      "12": "feat",
+      "16": "feat"
+    },
+    "asiFeat": {
+      "4": "Skill Expert",
+      "8": "Boogie Down",
+      "12": "Beguiling Tactics",
+      "16": "Maximum: Best Friend"
+    },
+    "classChoices": {
+      "Scout": {
+        "evasion": {
+          "15": [
+            "Constitution"
+          ]
+        }
+      }
+    },
+    "levelData": {},
+    "classLevels": {
+      "1": "Scout",
+      "2": "Scout",
+      "3": "Scout",
+      "4": "Scout",
+      "5": "Scout",
+      "6": "Scout",
+      "7": "Scout",
+      "8": "Scout",
+      "9": "Scout",
+      "10": "Scout",
+      "11": "Scout",
+      "12": "Scout",
+      "13": "Scout",
+      "14": "Scout",
+      "15": "Scout",
+      "16": "Scout",
+      "17": "Scout",
+      "18": "Scout"
+    },
+    "techniques": [
+      {
+        "catalog": "originals",
+        "id": "e005",
+        "variant": null
+      }
+    ],
+    "techniqueless": false,
+    "tlMode": {},
+    "tlAsi": {},
+    "tlFeat": {},
+    "background": "freelance",
+    "backgroundFeat": "Cursed Energy Perception",
+    "backgroundTool": "Thieves’ Tools",
+    "backgroundEquipment": [
+      "Set of traveler’s clothes for streetwear",
+      "A notebook of jobs",
+      "A burner cellphone",
+      "Forgery kit or thieves’ tools",
+      "Wallet containing $2,000"
+    ],
+    "mindset": "free",
+    "feats": [],
+    "tools": [
+      "Thieves’ Tools"
+    ],
+    "notes": "“You heard two pairs of hands. How many of us did you count?”\n\nNAO  /  C   •   The Forty-Eighth Hour, pp. 16–17\n\nLarge, fifteen feet up on a 10 ft square platform. One pair of hands grips a beam while the other claps. A seam in the painted fascia gives sight over both plates. Frost falls from two light panels, each AC 17, 90 HP. Block the seam, break the support or separate both pairs of hands to spoil the trick. Blindsight 30 ft. Advantage on sight checks and Dex saves. Sense CE within 90 ft, +5 on related checks.\n\nPERFECT FORM  /  Awakened. Str 18, Dex 26 and Con 24 include +8 each. War God’s Body also adds 72 HP. Keep a 10 × 10 ft landing open when Nao swaps in person. Extra eyes give advantage by sight only once. Extra Limbs gives advantage to grapple and resist grapples and lifts Chanting limits if learned. Nao has no separate Chanting feat.\n\nOPEN  /  Name Mina as the willing Best Friend. With the room prepared, clap once to trade Kirai and Gaku for 0 CE. They finish at L and K. On your turn, leave a handprint in the frost and ready a route down. Sheets start prepared. If surprised before setup, skip the opening exchange and undo the room preparation. No extra attacks for a swap.\n\nAT W  /  When a runner reaches W, react for 2 CE. Trade the runner with Mina if possible. A second disjoint pair is optional. A pack resting on the switch stays there. Call out a dangerous arrival to Gaku. His prop still needs a legal trigger and his own reaction off turn.\n\nCLAP  /  See or perceive both within 60 ft. Both must fit. Clapping With Soul reduces the base 1 CE to 0. At this table Awakened Extra Limbs makes on-turn technique claps free. Keep the reaction and 2 CE price for an interrupt. Neither extra hands nor the normal no-action clap gives another reaction. Limit two moves per creature per turn. Preserve facing, momentum, conditions and altitude. No opportunity attacks. Only loose Small or larger CE objects qualify. Imbue the puppet before using it. The metal horse is ready while charged. A card is too small.\n\nUNWILLING  /  Each hostile saves Cha 19. One success stops that pair, spends the CE and protects the successful creature until your next turn. A moved hostile loses reactions until its next turn. Beguiling Tactics also calls for Int 19 or stun until the start of its next turn. First Int success grants advantage against later attempts this encounter.\n\nTURN TWO  /  Fake a clap as an action. Deception +11 vs Insight gives disadvantage on the next Beguiling save before your next turn ends. In melee instead, make four unarmed attacks, two Scout and two extra melee. Use Dex for +14 to hit, 2d8 + 8 each, bludgeoning, piercing or slashing. Spend the bonus action on one more strike, a grapple after striking unarmed, or Sharp Eyes. If the swap changed adjacency, take advantage on the next attack.\n\nONE REACTION  /  On an attack targeting you or Mina, Best Friend trades you for 0 CE once per round. On a hit against you, Boogie Down swaps you for a willing creature or eligible object for 2 CE. Compare the original roll to the arriving AC. Alternatively ignore a visible attacker’s damage with Swift Dodge, 3 per long rest, or retreat up to 120 ft when an enemy closes within 5 ft. Free inspiration can grant another reaction or bonus action each turn for 1 minute.\n\nDEFENSE  /  Unarmored AC 23 includes Curse Enhanced Body. Reaction, spend 1–5 CE to add that much to a physical save. Evasion covers Dex and Con. Mark a reaction when spent and refresh it on your turn. Reset the duet box each round.\n\nSTANDING OVATION  /  On initiative 20 after clashes declare all legal disjoint pairs before moving any. Protected hostiles save Cha against Domain DC. Skip suppressed pairs. Ordinary claps keep their own saves and movement caps. Expansion at 700 refinement  •  Base action before traits, 15 CE, 90 ft, 2 minutes. Domain DC 20, shell AC 18 and 750 HP. Occupy Technique Focus, choose inner or outer resistance and make the other side vulnerable. In your own Domain add eight damage dice once per damaging technique or Domain event. Technique range and area increase by half, durations double. Track 5 rounds of burnout when it falls. Keep this in reserve during the crossing.\n\nSTAND DOWN  /  Nao promised to take a younger sister skating on New Year’s Day. Ask which January. The contract covers one night. Proof that tomorrow repeats ends the job. Let the group cross at once. Otherwise stop at the shutter or the end of round two.",
+    "ceBonus": 0,
+    "refinement": 700,
+    "manuscripts": [],
+    "classSkills": {
+      "Scout": [
+        "Acrobatics",
+        "Insight"
+      ]
+    },
+    "expertise": [
+      "Perception"
+    ],
+    "featSkills": {
+      "asi-4": {
+        "feat": "Skill Expert",
+        "prof": "Stealth",
+        "expertise": "Stealth"
+      }
+    },
+    "hrVariant": "",
+    "hrOpts": {},
+    "hrAsi": {},
+    "specialTrait": "perfect-form",
+    "lover": {},
+    "carvedTechnique": "",
+    "boons": [],
+    "grants": {},
+    "equipment": [
+      "Shortsword in a belt sheath",
+      "Small wooden theater puppet, uncharged",
+      "Wax pencil and a mirror for signaling Kirai"
+    ],
+    "cursedTools": [],
+    "trackers": [
+      {
+        "id": "trk_swift",
+        "name": "Swift Dodge",
+        "max": 3,
+        "rest": "long"
+      },
+      {
+        "id": "trk_duet",
+        "name": "Best Friend this round",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_step",
+        "name": "Normal reaction spent",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_burn",
+        "name": "Burnout rounds elapsed",
+        "max": 5,
+        "rest": "manual"
+      }
+    ],
+    "v": 5,
+    "breakthroughs": {
+      "flashes": 0,
+      "awakenings": 0,
+      "log": []
+    },
+    "journal": [],
+    "classUnderstanding": "",
+    "rctOptIn": false,
+    "shikigami": null,
+    "featASI": {
+      "asi-4": {
+        "feat": "Skill Expert",
+        "ability": "WIS"
+      }
+    }
+  },
+  "trackers": {
+    "ce": 79,
+    "uses": {},
+    "actionStars": [
+      "[\"Boogie Woogie\",\"Clapping With Soul\"]",
+      "[\"Boogie Woogie\",\"Woogie\"]",
+      "[\"Boogie Woogie\",\"Round of Applause\"]",
+      "[\"Feat (Lv 16)\",\"Maximum: Best Friend\"]",
+      "[\"Scout 18\",\"Swift Dodge\"]",
+      "[\"Feat (Lv 12)\",\"Beguiling Tactics\"]"
+    ]
+  }
+}

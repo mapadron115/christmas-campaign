@@ -32,8 +32,8 @@ window.cast = [
  {
   "name": "Kirai Renshi",
   "group": "The night shift",
-  "power": "Malicious Radiance",
-  "role": "Screen the loft with light. Spend 2 CE if the room is prepared.",
+  "power": "Style Devil",
+  "role": "Guard the belt with bound cursed weapons; build Style Rank and reserve Judgement.",
   "link": "characters/Ritual-Archive-Kirai-Renshi.json",
   "id": "c48h04kirairenshi",
   "cls": "Strategist",

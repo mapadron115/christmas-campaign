@@ -24,7 +24,7 @@
     },
     "abilities": {
       "STR": 16,
-      "DEX": 15,
+      "DEX": 16,
       "CON": 18,
       "INT": 12,
       "WIS": 20,
@@ -65,12 +65,12 @@
       "16": "feat"
     },
     "asiFeat": {
-      "4": "Two Deaths Foretold",
-      "6": "Living Architecture",
-      "8": "Measured Velocity",
-      "10": "Black Sun Dominion",
-      "12": "Cursed Technique Reversal",
-      "16": "Refined Domain"
+      "4": "Weapon Expert",
+      "6": "Royal Guard Savant",
+      "8": "Weapon Freak",
+      "10": "Enemy Step",
+      "12": "Jackpot",
+      "16": "Reverse Technique Prodigy"
     },
     "classChoices": {
       "Strategist": {
@@ -112,7 +112,7 @@
     "techniques": [
       {
         "catalog": "originals",
-        "id": "e481",
+        "id": "e110",
         "variant": null
       }
     ],
@@ -151,7 +151,7 @@
       "Simple Domain"
     ],
     "tools": [],
-    "notes": "",
+    "notes": "KIRAI / L — Style Devil (replaces Malicious Radiance). Level 18 Strategist. Keep his identity, contract and team position. Four bound ordinary cursed weapons (no additional magic-item powers). Weapon Expert grants proficiency with all four; Cursed Imbuement can use WIS +5 for attack and damage. CE attack +11, DC 19. Start D, Swordmaster; no prepared light panels. The workshop catwalk supports Nao instead.\n\nPREPARATION — Sin Gauge filled in a prior combat at SSS: 6 CE already paid (177 maximum, 171 current). No RCT reveal before the planned half-HP threshold unless necessary to avoid death. RCT is enabled and Simple Domain remains available. Style rank starts D even with a stored gauge. Track Guard separately from Perfect Guard; each cap 6. At SSS, Quadruple S gives a free one-round Sin Devil Trigger once per short rest, retaining the gauge.\n\nCOMBAT — Rise one rank per own turn for a qualifying action different from the previous qualifying action; record every qualifying action. Reactions between turns count toward your previous turn. At B, Swordmaster adds 2 weapon dice once per turn; Royalguard reduces 2d10+18 (1d10+18 before B). A ignores the first heavy hit rank loss. At SS choose two Styles. Free switch once per turn at level 13, with ordinary bonus-action switch still available. Weapon Freak: bonus-action attack with different bound weapon after a bound weapon hit, no second rank rise. Royal Guard Savant: reaction, spend 2 ordinary Guard to take an ally’s damage within 10 ft, reduce it as Royalguard; do not gain Guard. Royal Release: add 1d10 force per ordinary Guard on a melee hit before damage. Perfect Guard only powers Guard Defense. Use Guard Defense reaction before damage, +1 AC per Guard or Perfect Guard until next turn.\n\nDEVIL TRIGGER — Action, 4 CE (3 at S), 1 min, flight 30 ft, PB healing at start of turns, B/P/S resistance, +1d8 on attack-roll hits. This healing is independent of RCT. Devil Sword Dante: 2 CE once per turn, choose +2d8 force on hit, +2 AC as bonus action, or four 1d8 force bolts as action. Sin Devil Trigger: bonus action, consume stored gauge, lasts three rounds; ends Devil Trigger, flight 80 ft, resistance except psychic/radiant, +2d10 damage on attack-roll hits. Sin Stinger: 2 CE action, melee CE attack, 6d10 force including transformation, Str DC 19 or launched 20 ft and prone. Demolition: action 4 CE, 20-ft sphere within 60 ft, all creatures Dex 19 for 6d10 force/half.\n\nMAXIMUM — Sin Finisher, Judgement: action during Sin Devil Trigger, ends transformation. Chosen hostiles within 30 ft of current position, Dex 19, 6d10 force + 6d10 fire (half each on success). No Black Flash or extra transformation dice. Can activate Sin Devil Trigger as bonus action and Judgement as action on the same turn. Reserve for the team's coordinated finale; any combined Maximum is a separate table ruling, not an automatic multiplier. If their fight ends before that, keep the existing stand-down with evidence of the repeating night.",
     "ceBonus": 60,
     "refinement": 1000,
     "manuscripts": [],
@@ -171,9 +171,29 @@
     "carvedTechnique": "",
     "boons": [],
     "grants": {},
-    "equipment": [],
+    "equipment": [
+      "Cursed longsword (bound Devil Arm; versatile)",
+      "Cursed dagger (bound Devil Arm)",
+      "Cursed hand crossbow (bound Devil Arm)",
+      "Cursed quarterstaff (bound Devil Arm)",
+      "20 crossbow bolts",
+      "Carbon copy of North’s contract"
+    ],
     "cursedTools": [],
-    "trackers": [],
+    "trackers": [
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_bolts",
+        "name": "Crossbow bolts spent",
+        "max": 20,
+        "rest": "manual"
+      }
+    ],
     "v": 5,
     "breakthroughs": {
       "flashes": 0,
@@ -182,25 +202,51 @@
     },
     "journal": [],
     "classUnderstanding": "",
-    "rctOptIn": false,
+    "rctOptIn": true,
     "shikigami": null,
     "featChoices": {
-      "asi-16": {
-        "feat": "Refined Domain",
+      "asi-4": {
+        "feat": "Weapon Expert",
         "picks": [
-          "Severe Danification"
+          "Longsword",
+          "Dagger",
+          "Hand Crossbow",
+          "Quarterstaff"
         ]
+      }
+    },
+    "featASI": {
+      "asi-4": {
+        "feat": "Weapon Expert",
+        "ability": "DEX"
       }
     }
   },
   "trackers": {
+    "ce": 171,
+    "uses": {},
+    "style": {
+      "style": "Swordmaster",
+      "rankIdx": 0,
+      "riseUsed": false,
+      "aIgnoreUsed": false,
+      "guards": 0,
+      "perfect": 0,
+      "secondStyle": "",
+      "trigger": false,
+      "danteUsed": false,
+      "gauge": true,
+      "sinTrigger": false,
+      "sinRounds": 0,
+      "quadUsed": false
+    },
     "actionStars": [
-      "[\"Malicious Radiance\",\"Light Lance and Light Constructs\"]",
-      "[\"Malicious Radiance\",\"Luminous Architecture\"]",
-      "[\"Malicious Radiance\",\"Murderous Designation\"]",
-      "[\"Malicious Radiance\",\"Radiant Pursuit\"]",
-      "[\"Feat\",\"Simple Domain\"]",
-      "[\"Malicious Radiance\",\"Maximum • Malicious Aurora\"]"
+      "[\"Style Devil\",\"Royalguard\"]",
+      "[\"Feat (Lv 6)\",\"Royal Guard Savant\"]",
+      "[\"Feat (Lv 8)\",\"Weapon Freak\"]",
+      "[\"Style Devil\",\"Devil Sword Dante\"]",
+      "[\"Style Devil\",\"Sin Devil Trigger\"]",
+      "[\"Style Devil\",\"Maximum: Sin Finisher, Judgement\"]"
     ]
   },
   "format": "ritual-archive-character-1"

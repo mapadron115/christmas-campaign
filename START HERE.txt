@@ -132,9 +132,20 @@ Kirai Renshi   Warrior  /  Style Devil, six bound Devil Arms
 
 Prepared room starts after setup. Mina paid 2 CE for two strands. Gaku paid
 4 CE for two charged props. Kirai paid 6 CE for an earlier Sin Gauge and
-9 CE for three enhanced Devil Arms; starts at rank D, 124/139 CE.
-The workshop catwalk supports Nao. If surprised, keep Kirai’s earlier prepaid gauge and enhancements. The encounter lasts at most two rounds. Proof, a credible
+6 CE for Dragonfly Knuckles and Six Realms Staff; starts at rank D, 127/139 CE.
+The workshop catwalk supports Nao. If surprised, keep Kirai’s earlier prepaid gauge and enhancements. The full mercenary battle has no automatic two-round cutoff; the optional short crossing does. Proof, a credible
 bypass or two weighted plates can get the party through without a knockout.
+
+Kirai’s rank progression: D/C — Dragonfly Knuckles and Six Realms Staff;
+B/A/S/SS — add Sword of Summer and Playful Cloud; SSS — unsheathe Dáinsleif
+and Tyrfing immediately before Quadruple S. Call that activation SSSS (a
+cinematic label, not an extra rank). Rank rises at most once per qualifying
+own turn, with a different qualifying action than the previous one. The
+party can stop rank advancement or beat him before the reveal. Both swords
+can be held for the reveal when legal, but Tyrfing attacks two-handed;
+Dáinsleif must reduce a creature to 0 HP before being sheathed, and Tyrfing
+requires a qualifying death within 60 ft. Neither vow is bypassed. Quadruple
+S grants one round of Sin Devil Trigger and preserves the stored gauge.
 
 Open Kirai in the campaign builder. The previous Malicious Radiance/Strategist preset is retired; the builder backs up old local Kirai sheets before migration.
 To use a character in the main Archive, choose Import backup and pick the

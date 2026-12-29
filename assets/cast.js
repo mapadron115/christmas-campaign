@@ -33,7 +33,7 @@ window.cast = [
   "name": "Kirai Renshi",
   "group": "The night shift",
   "power": "Style Devil",
-  "role": "Frontline Warrior with six bound Devil Arms in three escalating pairs.",
+  "role": "Frontline Warrior with six bound Devil Arms unlocked at D, B and SSS.",
   "link": "characters/Ritual-Archive-Kirai-Renshi.json",
   "id": "c48h04kirairenshi",
   "cls": "Warrior",

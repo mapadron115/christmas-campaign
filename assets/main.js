@@ -23,9 +23,9 @@ const shapes = {
 function icon(n){return `<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="${shapes[n]}"/></svg>`}
 document.querySelectorAll('[data-icon]').forEach(x=>x.outerHTML=icon(x.dataset.icon));
 const external='target="_blank" rel="noopener"';
-const gm='The-Forty-Eighth-Hour-GM-Screen.html?edition=warrior-21';
+const gm='The-Forty-Eighth-Hour-GM-Screen.html?edition=style-ranks-23';
 const castBook='pdf/Cast-at-the-table.pdf';
-const night='characters/Night-Shift-Builder.html?edition=warrior-21';
+const night='characters/Night-Shift-Builder.html?edition=style-ranks-23';
 const pdf='pdf/The-Forty-Eighth-Hour-';
 const archive='https://github.com/mapadron115/christmas-campaign/releases/latest/download/The-Forty-Eighth-Hour.zip';
 const hints=[

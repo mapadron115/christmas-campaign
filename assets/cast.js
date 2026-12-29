@@ -33,10 +33,10 @@ window.cast = [
   "name": "Kirai Renshi",
   "group": "The night shift",
   "power": "Style Devil",
-  "role": "Guard the belt with bound cursed weapons; build Style Rank and reserve Judgement.",
+  "role": "Frontline Warrior with six bound Devil Arms; protect the crew and reserve Judgement.",
   "link": "characters/Ritual-Archive-Kirai-Renshi.json",
   "id": "c48h04kirairenshi",
-  "cls": "Strategist",
+  "cls": "Warrior",
   "lv": 18
  },
  {

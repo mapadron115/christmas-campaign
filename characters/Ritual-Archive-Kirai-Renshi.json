@@ -6,16 +6,16 @@
     "level": 18,
     "ancestry": "human",
     "heritage": "sorcerer",
-    "cls": "Strategist",
+    "cls": "Warrior",
     "ceAbility": "WIS",
     "abilityMethod": "dice",
     "abilityBase": {
-      "CHA": 10,
-      "WIS": 18,
-      "CON": 17,
-      "STR": 16,
+      "STR": 15,
+      "DEX": 17,
+      "CON": 16,
       "INT": 12,
-      "DEX": 15
+      "WIS": 18,
+      "CHA": 10
     },
     "ancestryPicks": {
       "sorcererFeat": "Beginner Cursed Energy",
@@ -23,27 +23,19 @@
       "p1": "CON"
     },
     "abilities": {
-      "STR": 16,
-      "DEX": 16,
-      "CON": 18,
+      "STR": 15,
+      "DEX": 17,
+      "CON": 17,
       "INT": 12,
       "WIS": 20,
       "CHA": 10
     },
     "asi": {
       "4": [
-        "STR",
-        "STR"
-      ],
-      "6": [
-        "STR",
-        "STR"
+        "DEX",
+        "CON"
       ],
       "8": [
-        "STR",
-        "STR"
-      ],
-      "10": [
         "STR",
         "STR"
       ],
@@ -57,57 +49,37 @@
       ]
     },
     "asiMode": {
-      "4": "feat",
-      "6": "feat",
+      "4": "asi",
       "8": "feat",
-      "10": "feat",
       "12": "feat",
       "16": "feat"
     },
     "asiFeat": {
-      "4": "Weapon Expert",
-      "6": "Royal Guard Savant",
-      "8": "Weapon Freak",
-      "10": "Enemy Step",
-      "12": "Jackpot",
-      "16": "Reverse Technique Prodigy"
+      "8": "Royal Guard Savant",
+      "12": "Weapon Freak",
+      "16": "Cursed Energy Trait"
     },
-    "classChoices": {
-      "Strategist": {
-        "modifications": {
-          "2": [
-            "Empowered Technique",
-            "Quickened Technique"
-          ],
-          "10": [
-            "Twinned Technique"
-          ],
-          "17": [
-            "Seeking Technique"
-          ]
-        }
-      }
-    },
+    "classChoices": {},
     "levelData": {},
     "classLevels": {
-      "1": "Strategist",
-      "2": "Strategist",
-      "3": "Strategist",
-      "4": "Strategist",
-      "5": "Strategist",
-      "6": "Strategist",
-      "7": "Strategist",
-      "8": "Strategist",
-      "9": "Strategist",
-      "10": "Strategist",
-      "11": "Strategist",
-      "12": "Strategist",
-      "13": "Strategist",
-      "14": "Strategist",
-      "15": "Strategist",
-      "16": "Strategist",
-      "17": "Strategist",
-      "18": "Strategist"
+      "1": "Warrior",
+      "2": "Warrior",
+      "3": "Warrior",
+      "4": "Warrior",
+      "5": "Warrior",
+      "6": "Warrior",
+      "7": "Warrior",
+      "8": "Warrior",
+      "9": "Warrior",
+      "10": "Warrior",
+      "11": "Warrior",
+      "12": "Warrior",
+      "13": "Warrior",
+      "14": "Warrior",
+      "15": "Warrior",
+      "16": "Warrior",
+      "17": "Warrior",
+      "18": "Warrior"
     },
     "techniques": [
       {
@@ -139,9 +111,7 @@
       "Curse Enhanced Body",
       "Cursed Energy Slash",
       "Improved Cursed Energy Output",
-      "Cursed Energy Trait",
       "Cursed Energy Trait Mastery",
-      "Cursed Projectiles",
       "One In A Billion",
       "Chanting",
       "Blessed by Black Sparks",
@@ -151,14 +121,14 @@
       "Simple Domain"
     ],
     "tools": [],
-    "notes": "KIRAI / L — Style Devil (replaces Malicious Radiance). Level 18 Strategist. Keep his identity, contract and team position. Four bound ordinary cursed weapons (no additional magic-item powers). Weapon Expert grants proficiency with all four; Cursed Imbuement can use WIS +5 for attack and damage. CE attack +11, DC 19. Start D, Swordmaster; no prepared light panels. The workshop catwalk supports Nao instead.\n\nPREPARATION — Sin Gauge filled in a prior combat at SSS: 6 CE already paid (177 maximum, 171 current). No RCT reveal before the planned half-HP threshold unless necessary to avoid death. RCT is enabled and Simple Domain remains available. Style rank starts D even with a stored gauge. Track Guard separately from Perfect Guard; each cap 6. At SSS, Quadruple S gives a free one-round Sin Devil Trigger once per short rest, retaining the gauge.\n\nCOMBAT — Rise one rank per own turn for a qualifying action different from the previous qualifying action; record every qualifying action. Reactions between turns count toward your previous turn. At B, Swordmaster adds 2 weapon dice once per turn; Royalguard reduces 2d10+18 (1d10+18 before B). A ignores the first heavy hit rank loss. At SS choose two Styles. Free switch once per turn at level 13, with ordinary bonus-action switch still available. Weapon Freak: bonus-action attack with different bound weapon after a bound weapon hit, no second rank rise. Royal Guard Savant: reaction, spend 2 ordinary Guard to take an ally’s damage within 10 ft, reduce it as Royalguard; do not gain Guard. Royal Release: add 1d10 force per ordinary Guard on a melee hit before damage. Perfect Guard only powers Guard Defense. Use Guard Defense reaction before damage, +1 AC per Guard or Perfect Guard until next turn.\n\nDEVIL TRIGGER — Action, 4 CE (3 at S), 1 min, flight 30 ft, PB healing at start of turns, B/P/S resistance, +1d8 on attack-roll hits. This healing is independent of RCT. Devil Sword Dante: 2 CE once per turn, choose +2d8 force on hit, +2 AC as bonus action, or four 1d8 force bolts as action. Sin Devil Trigger: bonus action, consume stored gauge, lasts three rounds; ends Devil Trigger, flight 80 ft, resistance except psychic/radiant, +2d10 damage on attack-roll hits. Sin Stinger: 2 CE action, melee CE attack, 6d10 force including transformation, Str DC 19 or launched 20 ft and prone. Demolition: action 4 CE, 20-ft sphere within 60 ft, all creatures Dex 19 for 6d10 force/half.\n\nMAXIMUM — Sin Finisher, Judgement: action during Sin Devil Trigger, ends transformation. Chosen hostiles within 30 ft of current position, Dex 19, 6d10 force + 6d10 fire (half each on success). No Black Flash or extra transformation dice. Can activate Sin Devil Trigger as bonus action and Judgement as action on the same turn. Reserve for the team's coordinated finale; any combined Maximum is a separate table ruling, not an automatic multiplier. If their fight ends before that, keep the existing stand-down with evidence of the repeating night.",
+    "notes": "KIRAI / L — Level 18 Warrior, Style Devil. STR 15, DEX 18, CON 18, INT 12, WIS 20, CHA 10 after level-4 ASI; PB +6, CE attack +11, DC 19. HP 181 using the builder’s per-level CON calculation. Unarmored AC 21 with Curse Enhanced Body, 22 with Smooth trait, +1 while wielding two separate melee weapons via Dual Wielder. Speed 40 ft with mastered Smooth, advantage on initiative; all saves proficient (Str +8, Dex +10, Con +10, Int +7, Wis +11, Cha +6). Keep his identity, contract and team position.\n\nPREPARATION — 139 CE maximum (retains original GM +60 reserve). Previous combat at SSS filled Sin Gauge for 6 CE; rank starts D in Swordmaster. Weapon Enhancement paid 3 CE on each of Durandal, Dragonfly Knuckles and Six Realms Staff (9 CE total, duration 1 hour). Nyoi Staff already has +3, Sword of Summer and Tyrfing +4; no stacking. Start 124 CE. Enhancement follows the same Six Realms item across forms as a table ruling; shield form gains no weapon attack bonus. No prepared light panels; Nao uses the workshop catwalk. Cursed Imbuement uses WIS +5 in place of STR/DEX on proficient weapons and unarmed strikes; natural 1 requires CE check vs DC 19 to avoid shattering a weapon (1 necrotic for unarmed). Use standard tool durability adjudication. Do not automatically add weapon bonuses twice. One-hour enhancement expires normally.\n\nREINFORCEMENT — GM build assumption: seven prior Black Flashes + one RCT awakening (eight breakthroughs) for Mastered CE Manipulation and Warrior Destructive Cursed Strike. Cursed Strike on hit: 2d8 necrotic per CE spent; Destructive Cursed Strike +5 necrotic up to 12 times/day. Cursed Reinforcement as action, bonus or reaction: 5 temporary HP per CE, no stacking separate temp HP pools. Mastered technique cost reduction applies only to eligible base technique activation costs (minimum 1); prepared CE deliberately charged at full listed cost. Curse Enhanced Body reaction spends up to CE modifier for a saving throw bonus, RCT allows mental saves too. Smooth Mastery reduces B/P/S damage by 5, reaction 1 CE for +10 AC against an attack; competes with Royalguard, Guard Defense and other reactions. Improved Output once/turn +5 attack damage, reaction 1 CE reduces damage by 15. One reaction unless expressly granted another. RCT pool 270, basic 10 HP per CE; conceal until the planned half-HP threshold unless survival demands it. Simple Domain, Falling Blossom Emotion available. Undaunted bonus action heals 1d10+18 twice/short rest; can reveal this before RCT.\n\nWEAPONS — six individually bound Devil Arms; Sword of Summer, Tyrfing, Six Realms Staff, and Durandal require tool attunement (4 of 6 slots). Draw/exchange a carried bound weapon free once per turn; respect hands. Cursed Enhancement +3 active on three arms and Nyoi +3 innate: +14 to hit, +8 weapon damage modifier with Cursed Imbuement. Sword of Summer and Tyrfing +4: +15 to hit, +9 damage modifier.  Warrior Combat Prowess replaces normal damage die with d12 for eligible one-handed melee weapons/unarmed strikes (not extra damage dice), excludes finesse use. Keep Tool Dice and independent damage riders separate. Four attacks per Attack action; Dragonfly Knuckles add one additional attack per action, not recursively; Weapon Freak gives one bonus attack after a bound weapon hit using a different bound weapon, competing with ordinary bonus attack/grapple, Style, RCT, transformation and other bonus actions. Unerring Blows rerolls one missed attack each turn; Unstoppable rerolls two failed saves per long rest.\n\nARSENAL — Sword of Summer: oath to bring Nao, Mina and Gaku back alive; when honored, autonomous attack once per turn for 2 CE with no action, range 60 ft movement and 5-ft target reach, 2d10 slashing + modifiers. Interposing Steel reaction 2 CE for +4 AC to self/named ally if sword within 30 ft. Summer’s Edge +5d8 fire/slashing on hit once/turn for 4 CE. Sword alone is not a second full turn. Tyrfing: +4 greatsword, heavy two-handed (normal 2d6, no Warrior d12 replacement). +3d10 necrotic once/turn on hit, crit range 19–20 while debt unpaid; cannot voluntarily sheathe, abandon, dismiss or switch away until valid death within 60 ft. Every unpaid minute costs 12d10 necrotic ignoring resistance/immunity and equal max HP loss. Reserve for deliberate escalation; no fodder sacrifice, no Weapon Freak exploit. Six Realms Staff: true dominant emotion determines form, at most one transformation/round, Tool Die d12. Use tool’s named form rules; do not assume all forms one-handed. Cycle of Samsara 6 CE bonus action, Focus, once/long rest. No forced emotion or free Zero awakening. Durandal: guard and protect team, Integrity cap 6; up to 2 spent for force riders. Dragonfly Knuckles: action economy and crit pressure. Nyoi Staff: reach + 1d12 lightning per hit, no Mythical Beast Amber charge. Use normal tool attack rules for named Tool effects. Cursed Imbuement and damage-type conversion do not make all tool riders raw CE. Never hold six weapons simultaneously; autonomous Sword of Summer must be tracked separately.\n\nSTYLE — Rise once per own turn for a qualifying action different from the previous qualifying action; record every qualifying action even after advancing. At B Swordmaster adds 2 weapon dice once/turn, Royalguard reduces 2d10+18 (1d10+18 before B) for 1 CE reaction. Guard and Perfect Guard cap 6 each; only ordinary Guard powers Royal Release (1d10 force each before melee damage) and Royal Guard Savant (2 Guard, reaction, intercept ally within 10 ft, reduce damage, no gain). Guard Defense grants +1 AC per Guard or Perfect Guard spent. At A ignore first heavy-hit rank loss; at SS choose two Styles. One free switch per turn at L13; bonus-action switch remains. DEX/CON saves and reactions matter; no manufactured attacks to farm Guard.\n\nTRANSFORM — Devil Trigger action 4 CE (3 at S), 1 min, fly 30 ft, heals PB at start of turn, B/P/S resistance, +1d8 per attack-roll hit. Devil Sword Dante 2 CE once/turn, choose +2d8 force on hit, +2 AC as bonus action, or four 1d8 force ranged CE bolts as action. Sin Devil Trigger bonus action consume stored gauge, lasts three rounds, ends Devil Trigger, fly 80 ft, resistance all except psychic/radiant, +2d10 per attack-roll hit. Sin Stinger action 2 CE, melee CE attack 6d10 force including transformation, Str 19 or launch 20 ft upward and prone. Demolition 4 CE action 20-ft sphere within 60 ft, all creatures Dex 19 for 6d10 force / half. Quadruple S at SSS: once/short rest free one-round transformation, keeps gauge.\n\nMAXIMUM — Sin Finisher, Judgement: action during Sin Devil Trigger, ends transformation; chosen hostiles within 30 ft, Dex 19, 6d10 force + 6d10 fire, halve each on success. No Black Flash or extra transformation dice. Activate stored gauge as bonus action, then Judgement action on the same turn; reserve for coordinated finale. Any composite Maximum requires table agreement. Existing crossing stand-down conditions remain unless GM opts for the extended mercenary battle.",
     "ceBonus": 60,
     "refinement": 1000,
     "manuscripts": [],
     "classSkills": {
-      "Strategist": [
-        "Medicine",
-        "Investigation"
+      "Warrior": [
+        "Athletics",
+        "Perception"
       ]
     },
     "expertise": [],
@@ -172,19 +142,82 @@
     "boons": [],
     "grants": {},
     "equipment": [
-      "Cursed longsword (bound Devil Arm; versatile)",
-      "Cursed dagger (bound Devil Arm)",
-      "Cursed hand crossbow (bound Devil Arm)",
-      "Cursed quarterstaff (bound Devil Arm)",
-      "20 crossbow bolts",
+      "Sword of Summer (bound Devil Arm)",
+      "Tyrfing (bound Devil Arm; keep sheathed unless willing to incur Blood Debt)",
+      "Six Realms Staff — Rikudōkon (bound Devil Arm, all forms)",
+      "Durandal (bound Devil Arm)",
+      "Dragonfly Knuckles (bound Devil Arm)",
+      "Nyoi Staff (bound Devil Arm)",
+      "Light crossbow and 20 bolts (unbound backup)",
       "Carbon copy of North’s contract"
     ],
-    "cursedTools": [],
+    "cursedTools": [
+      {
+        "name": "Sword of Summer",
+        "grade": "Tool Special Grade",
+        "notes": "e304 • Attuned and bound longsword, +4 attack/damage, 1d10 slashing. Hero’s Oath: bring Nao, Mina and Gaku back alive; while honoring it, 2 CE once/turn autonomous 60-ft move and 2d10 slashing attack (otherwise bonus action, if not disabled). Interposing Steel reaction 2 CE: sword within 30 ft of self or named ally moves 30 ft to grant +4 AC against one attack. Summer’s Edge 4 CE once/turn: on hit +5d8 fire/slashing. Betrayal disables autonomy until long rest; gifting permanent ownership breaks bond."
+      },
+      {
+        "name": "Tyrfing",
+        "grade": "Tool Grade 1",
+        "notes": "e295 • Attuned and bound heavy two-handed greatsword, 2d6 slashing, +4 attack/damage. Once/turn on hit +3d10 necrotic; while Blood Debt unpaid crit 19–20. On draw cannot willingly sheathe, dismiss or abandon until a valid non-trivial creature dies within 60 ft. No Weapon Freak or free swap bypass. First unpaid minute and each thereafter: 12d10 necrotic ignoring resistance/immunity, max HP reduced equally. Keep sheathed until decisive escalation."
+      },
+      {
+        "name": "Six Realms Staff — Rikudōkon",
+        "grade": "Tool Special Grade",
+        "notes": "e245 • Attuned, bound as one Arm in all forms; Tool Die d12 at L18. Genuine emotion determines form, start turn or major reversal, once/round; no manual cycling. God: force/push; Animal: moving targets prone/push; Human: 1 CE reaction counterattack; Asura: reaction 2d12+6 damage reduction on self/nearby ally; Hungry Ghost: wounded target pull; Hell: 2 CE movement-separation mark. Cycle of Samsara bonus action 6 CE, Focus 1 min, once/long rest; genuine transitions only, Farewells per dossier. Zero unavailable absent its narrative awakening."
+      },
+      {
+        "name": "Durandal",
+        "grade": "Tool Grade 1",
+        "notes": "e229 • Attuned, bound. Longsword 1d8/1d10; Integrity bank from successful damage reduction (cap PB); spend up to 2 for +1 Tool Die force each. Crossguard reaction 1 CE +2 AC vs one melee attack; gain Integrity on a miss. Hold the Pass bonus 2 CE; opportunity hits stop speed. Relic’s Refusal reaction once/long rest if disarmed within 120 ft."
+      },
+      {
+        "name": "Dragonfly Knuckles",
+        "grade": "Tool Grade 1",
+        "notes": "e449 • Bound, no attunement. One additional attack per Attack action when attacking using the knuckles (nonrecursive table ruling), once/turn +1d6 necrotic, crit gives target disadvantage against Kirai until end of target’s turn."
+      },
+      {
+        "name": "Nyoi Staff",
+        "grade": "Tool Grade 1",
+        "notes": "e464 • Bound, no attunement. Reach quarterstaff, +3 attack/damage and +1d12 lightning per hit. Mythical Beast Amber charging is unavailable; no stored-bolt release on this build."
+      }
+    ],
     "trackers": [
       {
-        "id": "trk_clash",
-        "name": "Weapon clashes",
+        "id": "trk_wind",
+        "name": "Undaunted",
+        "max": 2,
+        "rest": "short"
+      },
+      {
+        "id": "trk_reroll",
+        "name": "Unstoppable",
+        "max": 2,
+        "rest": "long"
+      },
+      {
+        "id": "trk_hit",
+        "name": "Unerring Blows this turn",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_warstrike",
+        "name": "Destructive Cursed Strike",
+        "max": 12,
+        "rest": "long"
+      },
+      {
+        "id": "trk_integrity",
+        "name": "Durandal Integrity (used as bank; reset at combat end)",
         "max": 6,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_refusal",
+        "name": "Durandal Relic’s Refusal",
+        "max": 1,
         "rest": "long"
       },
       {
@@ -192,38 +225,61 @@
         "name": "Crossbow bolts spent",
         "max": 20,
         "rest": "manual"
+      },
+      {
+        "id": "trk_clash",
+        "name": "Weapon clashes",
+        "max": 6,
+        "rest": "long"
+      },
+      {
+        "id": "trk_summer",
+        "name": "Sword of Summer autonomous attack this turn",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_edge",
+        "name": "Summer’s Edge this turn",
+        "max": 1,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_debt",
+        "name": "Tyrfing Blood Debt elapsed rounds (10 = 1 minute)",
+        "max": 10,
+        "rest": "manual"
+      },
+      {
+        "id": "trk_samsara",
+        "name": "Cycle of Samsara",
+        "max": 1,
+        "rest": "long"
       }
     ],
     "v": 5,
     "breakthroughs": {
-      "flashes": 0,
-      "awakenings": 0,
+      "flashes": 7,
+      "awakenings": 1,
       "log": []
     },
     "journal": [],
-    "classUnderstanding": "",
+    "classUnderstanding": "Warrior",
     "rctOptIn": true,
     "shikigami": null,
     "featChoices": {
-      "asi-4": {
-        "feat": "Weapon Expert",
+      "asi-16": {
+        "feat": "Cursed Energy Trait",
         "picks": [
-          "Longsword",
-          "Dagger",
-          "Hand Crossbow",
-          "Quarterstaff"
+          "Smooth"
         ]
       }
     },
-    "featASI": {
-      "asi-4": {
-        "feat": "Weapon Expert",
-        "ability": "DEX"
-      }
-    }
+    "featASI": {}
   },
   "trackers": {
-    "ce": 171,
+    "ce": 124,
+    "hp": 181,
     "uses": {},
     "style": {
       "style": "Swordmaster",
@@ -238,13 +294,14 @@
       "gauge": true,
       "sinTrigger": false,
       "sinRounds": 0,
-      "quadUsed": false
+      "quadUsed": false,
+      "lastAction": ""
     },
     "actionStars": [
+      "[\"Warrior 18\",\"Undaunted\"]",
       "[\"Style Devil\",\"Royalguard\"]",
-      "[\"Feat (Lv 6)\",\"Royal Guard Savant\"]",
-      "[\"Feat (Lv 8)\",\"Weapon Freak\"]",
-      "[\"Style Devil\",\"Devil Sword Dante\"]",
+      "[\"Feat (Lv 8)\",\"Royal Guard Savant\"]",
+      "[\"Feat (Lv 12)\",\"Weapon Freak\"]",
       "[\"Style Devil\",\"Sin Devil Trigger\"]",
       "[\"Style Devil\",\"Maximum: Sin Finisher, Judgement\"]"
     ]

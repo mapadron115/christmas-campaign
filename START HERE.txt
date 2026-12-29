@@ -22,7 +22,8 @@ starts silent and remembers its volume on this device.
 The Characters tab lists 18 level 18 builds. Open a sheet and expand GM
 notes for the first turn and printed encounter rule. Click Favorites for
 six pinned actions. The dropdown switches characters. For a paper copy
-print the matching page of pdf/Cast-at-the-table.pdf.
+print the matching page of pdf/Cast-at-the-table.pdf (Kirai’s archived printed page
+predates the new build; use his updated live sheet).
 
 Use GM 20 for the two original level 20 bosses. On GM 22 the four Penguins
 share one assist. Choose a full character turn or the printed role for any
@@ -122,19 +123,20 @@ FOUR ON THE NIGHT SHIFT
 Open defenders from GM 16, 17 or 26, or open characters/Night-Shift-Builder.html.
 Four level 18 defenders are ready. Pick a sheet and choose Favorites.
 The green shortcuts and Trackers spend the same resources. Page 26 gives
-all four profiles, including your existing Malicious Radiance user.
+all four profiles, including the replacement Style Devil Warrior.
 
 Nao Kurose     Scout  /  Boogie Woogie, awakened Perfect Form
 Mina Akitsu    Support Specialist  /  Bungee Gum
 Gaku Nanase    Warrior  /  Kinetic Imbuement
+Kirai Renshi   Warrior  /  Style Devil, six bound Devil Arms
 
 Prepared room starts after setup. Mina paid 2 CE for two strands. Gaku paid
-4 CE for two charged props. Kirai pays 2 CE for two panels on his own sheet.
-Use early arrival if the party catches them before setup. Keep Kirai at full
-CE in that case. The encounter lasts at most two rounds. Proof, a credible
+4 CE for two charged props. Kirai paid 6 CE for an earlier Sin Gauge and
+9 CE for three enhanced Devil Arms; starts at rank D, 124/139 CE.
+The workshop catwalk supports Nao. If surprised, keep Kirai’s earlier prepaid gauge and enhancements. The encounter lasts at most two rounds. Proof, a credible
 bypass or two weighted plates can get the party through without a knockout.
 
-Open Kirai in the campaign builder. His original sheet remains separate.
+Open Kirai in the campaign builder. The previous Malicious Radiance/Strategist preset is retired; the builder backs up old local Kirai sheets before migration.
 To use a character in the main Archive, choose Import backup and pick the
 corresponding JSON from the characters folder at
 https://mapadron115.github.io/JJK-D-D-Library/builder.html

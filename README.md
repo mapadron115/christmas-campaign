@@ -4,7 +4,7 @@
 
 * [Player handouts](https://mapadron115.github.io/christmas-campaign/#handouts) — share a single letter, puzzle or board with its Copy link button. The GM handout list also has a QR code per file and a separate player entrance code.
 * [GM desk](https://mapadron115.github.io/christmas-campaign/#gm) — adventure reader, ledger, characters, maps and print books.
-* [Character sheets](https://mapadron115.github.io/christmas-campaign/#cast) — 18 level 18 builds, campaign notes, six favorites each and a [printable cast book](pdf/Cast-at-the-table.pdf). The original level 20 boss profiles are on GM 20. Kirai Renshi now uses Style Devil in the roster and downloadable JSON; import that JSON in the main Ritual Archive builder. The embedded campaign builder, GM screen, printable PDF and offline release still contain the previous preset.
+* [Character sheets](https://mapadron115.github.io/christmas-campaign/#cast) — 18 level 18 builds, campaign notes, six favorites each and a [printable cast book](pdf/Cast-at-the-table.pdf). The original level 20 boss profiles are on GM 20. Kirai Renshi now uses Style Devil as a level-18 Warrior in the roster, campaign builder, downloadable JSON and GM screen. The archived printable PDF and offline ZIP release predate the replacement.
 * [Soundboard](https://mapadron115.github.io/christmas-campaign/soundboard.html) — play individual cues with 1–4, Q–R or A–F. Escape stops all sounds.
 * [Offline edition](https://github.com/mapadron115/christmas-campaign/releases/latest) — extract the complete archive and open index.html in a desktop browser.
 

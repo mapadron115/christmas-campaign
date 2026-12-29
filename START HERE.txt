@@ -22,8 +22,7 @@ starts silent and remembers its volume on this device.
 The Characters tab lists 18 level 18 builds. Open a sheet and expand GM
 notes for the first turn and printed encounter rule. Click Favorites for
 six pinned actions. The dropdown switches characters. For a paper copy
-print the matching page of pdf/Cast-at-the-table.pdf (Kirai’s archived printed page
-predates the new build; use his updated live sheet).
+print the matching page of pdf/Cast-at-the-table.pdf.
 
 Use GM 20 for the two original level 20 bosses. On GM 22 the four Penguins
 share one assist. Choose a full character turn or the printed role for any
@@ -142,8 +141,10 @@ and Tyrfing immediately before Quadruple S. Call that activation SSSS (a
 cinematic label, not an extra rank). Rank rises at most once per qualifying
 own turn, with a different qualifying action than the previous one. The
 party can stop rank advancement or beat him before the reveal. Both swords
-can be held for the reveal when legal, but Tyrfing attacks two-handed;
-Dáinsleif must reduce a creature to 0 HP before being sheathed, and Tyrfing
+can be held for the reveal when legal. Tyrfing attacks two-handed until
+Sin Devil Trigger; in that form Kirai may wield it one-handed alongside
+Dáinsleif using his existing Dual Wielder feat. When the form ends, Tyrfing
+again requires two hands to attack. Dáinsleif must reduce a creature to 0 HP before being sheathed, and Tyrfing
 requires a qualifying death within 60 ft. Neither vow is bypassed. Quadruple
 S grants one round of Sin Devil Trigger and preserves the stored gauge.
 

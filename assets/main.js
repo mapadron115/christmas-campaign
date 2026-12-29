@@ -23,11 +23,11 @@ const shapes = {
 function icon(n){return `<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="${shapes[n]}"/></svg>`}
 document.querySelectorAll('[data-icon]').forEach(x=>x.outerHTML=icon(x.dataset.icon));
 const external='target="_blank" rel="noopener"';
-const gm='The-Forty-Eighth-Hour-GM-Screen.html?edition=style-ranks-23';
+const gm='The-Forty-Eighth-Hour-GM-Screen.html?edition=devil-form-24';
 const castBook='pdf/Cast-at-the-table.pdf';
-const night='characters/Night-Shift-Builder.html?edition=style-ranks-23';
+const night='characters/Night-Shift-Builder.html?edition=devil-form-24';
 const pdf='pdf/The-Forty-Eighth-Hour-';
-const archive='https://github.com/mapadron115/christmas-campaign/releases/latest/download/The-Forty-Eighth-Hour.zip';
+const archive='https://github.com/mapadron115/christmas-campaign/archive/refs/heads/main.zip';
 const hints=[
  ['Frost compass','At the council, let one person track the hours.','compass'],
  ['Spirit sheet','One per player. Keep your gift and wish here.','star'],
@@ -109,7 +109,7 @@ function books(){
 function characters(){
  const groups=[...new Set(window.cast.map(s=>s.group))];
  return title('Behind the screen','Character sheets','All 18 builds use Ritual Archive rules. Pick a full sheet or the printed encounter role for each character. The four Penguins share one radio assist.',link(night,'Campaign builder','','button'))+
- '<div class="books">'+book('group','Cast at the table <span>18 pages</span>','Each page has stats, an opening turn, resource costs and the encounter rules. Quick page jumps straight to a character. Kirai’s printable PDF is archived; use his updated Style Devil Warrior sheet.',link(castBook,'Open PDF')+fileLink(castBook))+book('book','North &amp; Pitch <span>Level 20</span>','Original boss rules for the workshop. Use the GM ledger for current HP, CE and the bell count.',link(gm+'#g20','Boss sheets')+link(gm+'#g21','Domain')+link(gm+'#g25','Quick reference'))+'</div>'+
+ '<div class="books">'+book('group','Cast at the table <span>18 pages</span>','Each page has stats, an opening turn, resource costs and the encounter rules. Quick page jumps straight to a character. Kirai’s Style Devil Warrior sheet includes the rank-gated arsenal and Sin Devil Trigger exception.',link(castBook,'Open PDF')+fileLink(castBook))+book('book','North &amp; Pitch <span>Level 20</span>','Original boss rules for the workshop. Use the GM ledger for current HP, CE and the bell count.',link(gm+'#g20','Boss sheets')+link(gm+'#g21','Domain')+link(gm+'#g25','Quick reference'))+'</div>'+
  '<div class="sub"><h3>Level 18 roster</h3><label class="search"><i></i>'+icon('search')+'<input id="crewFilter" aria-label="Search characters" type="search" placeholder="Search name, class, technique"></label></div>'+
  groups.map(group=>`<section class="roster-group"><div class="rubric">${group}</div><div class="roster">${window.cast.filter(x=>x.group===group).map(x=>`<article class="sheet"><div class="detail"><h3>${x.name}<span>${x.cls}</span></h3><p class="soft"><strong>${x.power}.</strong> ${x.role}</p></div><div class="book-actions">${link(night+'&sheet='+x.id,'Open sheet','','lead')}${x.id==='c48h04kirairenshi'?'':link(castBook+'#page='+(window.cast.indexOf(x)+1),'Quick page','','tool','doc')}${fileLink(x.link,'JSON')}</div></article>`).join('')}</div></section>`).join('')+
  '<p class="note" id="nobody" hidden>No characters match that search.</p><p class="note">The guest cast uses the human sorcerer option for builder stats. Their appearance stays as written. Edits stay in this browser. Export a backup before changing devices. To add a sheet to your <a href="https://mapadron115.github.io/JJK-D-D-Library/builder.html" target="_blank" rel="noopener">Ritual Archive builder</a>, download its JSON and choose <strong>Import backup</strong>.</p>';
